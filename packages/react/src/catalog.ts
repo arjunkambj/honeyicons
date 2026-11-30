@@ -211,6 +211,7 @@ import { Heading3 } from "./icons/heading-3.js";
 import { Headphones } from "./icons/headphones.js";
 import { Heart } from "./icons/heart.js";
 import { HermesAgent } from "./icons/hermes-agent.js";
+import { Hexagon } from "./icons/hexagon.js";
 import { History } from "./icons/history.js";
 import { Home } from "./icons/home.js";
 import { HomeAngle } from "./icons/home-angle.js";
@@ -302,6 +303,7 @@ import { Npm } from "./icons/npm.js";
 import { NpmColor } from "./icons/npm-color.js";
 import { Nvidia } from "./icons/nvidia.js";
 import { NvidiaColor } from "./icons/nvidia-color.js";
+import { Octagon } from "./icons/octagon.js";
 import { OctagonX } from "./icons/octagon-x.js";
 import { Omnisend } from "./icons/omnisend.js";
 import { OneText } from "./icons/one-text.js";
@@ -340,6 +342,11 @@ import { PostscriptColor } from "./icons/postscript-color.js";
 import { Power } from "./icons/power.js";
 import { Presentation } from "./icons/presentation.js";
 import { Printer } from "./icons/printer.js";
+import { PriorityHigh } from "./icons/priority-high.js";
+import { PriorityLow } from "./icons/priority-low.js";
+import { PriorityMedium } from "./icons/priority-medium.js";
+import { PriorityNone } from "./icons/priority-none.js";
+import { PriorityUrgent } from "./icons/priority-urgent.js";
 import { Puzzle } from "./icons/puzzle.js";
 import { QrCode } from "./icons/qr-code.js";
 import { QuestionMark } from "./icons/question-mark.js";
@@ -417,6 +424,18 @@ import { SpinnerWave } from "./icons/spinner-wave.js";
 import { SquarePen } from "./icons/square-pen.js";
 import { Star } from "./icons/star.js";
 import { StarOff } from "./icons/star-off.js";
+import { StatusBacklog } from "./icons/status-backlog.js";
+import { StatusBlocked } from "./icons/status-blocked.js";
+import { StatusCancelled } from "./icons/status-cancelled.js";
+import { StatusChecking } from "./icons/status-checking.js";
+import { StatusDone } from "./icons/status-done.js";
+import { StatusDraft } from "./icons/status-draft.js";
+import { StatusInProgress } from "./icons/status-in-progress.js";
+import { StatusPaused } from "./icons/status-paused.js";
+import { StatusQuestion } from "./icons/status-question.js";
+import { StatusReady } from "./icons/status-ready.js";
+import { StatusSnoozed } from "./icons/status-snoozed.js";
+import { StatusTodo } from "./icons/status-todo.js";
 import { StayAi } from "./icons/stay-ai.js";
 import { StayAiColor } from "./icons/stay-ai-color.js";
 import { Sticker } from "./icons/sticker.js";
@@ -457,6 +476,7 @@ import { TransferVertical } from "./icons/transfer-vertical.js";
 import { Trash } from "./icons/trash.js";
 import { TrendingDown } from "./icons/trending-down.js";
 import { TrendingUp } from "./icons/trending-up.js";
+import { Triangle } from "./icons/triangle.js";
 import { TripleWhale } from "./icons/triple-whale.js";
 import { TripleWhaleColor } from "./icons/triple-whale-color.js";
 import { Trophy } from "./icons/trophy.js";
@@ -2203,6 +2223,14 @@ export const catalog: CatalogItem[] = [
 		component: HermesAgent,
 	},
 	{
+		name: "hexagon",
+		pascalName: "Hexagon",
+		category: "objects",
+		tags: ["hexagon","shape","geometry","polygon","six"],
+		variants: ["linear","bold"],
+		component: Hexagon,
+	},
+	{
 		name: "history",
 		pascalName: "History",
 		category: "time",
@@ -2931,6 +2959,14 @@ export const catalog: CatalogItem[] = [
 		component: NvidiaColor,
 	},
 	{
+		name: "octagon",
+		pascalName: "Octagon",
+		category: "objects",
+		tags: ["octagon","shape","geometry","polygon","eight"],
+		variants: ["linear","bold"],
+		component: Octagon,
+	},
+	{
 		name: "octagon-x",
 		pascalName: "OctagonX",
 		category: "status",
@@ -3233,6 +3269,46 @@ export const catalog: CatalogItem[] = [
 		tags: ["printer","print","paper","document","solar"],
 		variants: ["linear","bold"],
 		component: Printer,
+	},
+	{
+		name: "priority-high",
+		pascalName: "PriorityHigh",
+		category: "status",
+		tags: ["priority","high","bars","importance","level"],
+		variants: ["linear","bold"],
+		component: PriorityHigh,
+	},
+	{
+		name: "priority-low",
+		pascalName: "PriorityLow",
+		category: "status",
+		tags: ["priority","low","bars","importance","level"],
+		variants: ["linear","bold"],
+		component: PriorityLow,
+	},
+	{
+		name: "priority-medium",
+		pascalName: "PriorityMedium",
+		category: "status",
+		tags: ["priority","medium","bars","importance","level"],
+		variants: ["linear","bold"],
+		component: PriorityMedium,
+	},
+	{
+		name: "priority-none",
+		pascalName: "PriorityNone",
+		category: "status",
+		tags: ["priority","none","no-priority","dashes","unset"],
+		variants: ["linear","bold"],
+		component: PriorityNone,
+	},
+	{
+		name: "priority-urgent",
+		pascalName: "PriorityUrgent",
+		category: "status",
+		tags: ["priority","urgent","alert","exclamation","important","critical"],
+		variants: ["linear","bold"],
+		component: PriorityUrgent,
 	},
 	{
 		name: "puzzle",
@@ -3852,6 +3928,102 @@ export const catalog: CatalogItem[] = [
 		component: StarOff,
 	},
 	{
+		name: "status-backlog",
+		pascalName: "StatusBacklog",
+		category: "status",
+		tags: ["status","circle","progress","workflow","backlog","dashed","later","queue","waiting"],
+		variants: ["linear","bold"],
+		component: StatusBacklog,
+	},
+	{
+		name: "status-blocked",
+		pascalName: "StatusBlocked",
+		category: "status",
+		tags: ["status","circle","progress","workflow","blocked","minus","stopped","drop"],
+		variants: ["linear","bold"],
+		component: StatusBlocked,
+	},
+	{
+		name: "status-cancelled",
+		pascalName: "StatusCancelled",
+		category: "status",
+		tags: ["status","circle","progress","workflow","cancelled","canceled","discarded","x","closed"],
+		variants: ["linear","bold"],
+		component: StatusCancelled,
+	},
+	{
+		name: "status-checking",
+		pascalName: "StatusChecking",
+		category: "status",
+		tags: ["status","circle","progress","workflow","checking","review","testing","quarter","rechecking"],
+		variants: ["linear","bold"],
+		component: StatusChecking,
+	},
+	{
+		name: "status-done",
+		pascalName: "StatusDone",
+		category: "status",
+		tags: ["status","circle","progress","workflow","done","complete","finished","check","success"],
+		variants: ["linear","bold"],
+		component: StatusDone,
+	},
+	{
+		name: "status-draft",
+		pascalName: "StatusDraft",
+		category: "status",
+		tags: ["status","circle","progress","workflow","draft","dotted","idea","unsent"],
+		variants: ["linear","bold"],
+		component: StatusDraft,
+	},
+	{
+		name: "status-in-progress",
+		pascalName: "StatusInProgress",
+		category: "status",
+		tags: ["status","circle","progress","workflow","in-progress","half","started","working","doing"],
+		variants: ["linear","bold"],
+		component: StatusInProgress,
+	},
+	{
+		name: "status-paused",
+		pascalName: "StatusPaused",
+		category: "status",
+		tags: ["status","circle","progress","workflow","paused","hold","on-hold","pause"],
+		variants: ["linear","bold"],
+		component: StatusPaused,
+	},
+	{
+		name: "status-question",
+		pascalName: "StatusQuestion",
+		category: "status",
+		tags: ["status","circle","progress","workflow","question","help","unknown","decide","ask"],
+		variants: ["linear","bold"],
+		component: StatusQuestion,
+	},
+	{
+		name: "status-ready",
+		pascalName: "StatusReady",
+		category: "status",
+		tags: ["status","circle","progress","workflow","ready","dot","active","live","send"],
+		variants: ["linear","bold"],
+		component: StatusReady,
+	},
+	{
+		name: "status-snoozed",
+		pascalName: "StatusSnoozed",
+		category: "status",
+		tags: ["status","circle","progress","workflow","snoozed","later","deferred","clock","remind"],
+		variants: ["linear","bold"],
+		component: StatusSnoozed,
+	},
+	{
+		name: "status-todo",
+		pascalName: "StatusTodo",
+		category: "status",
+		tags: ["status","circle","progress","workflow","todo","to-do","open","not-started","empty"],
+		variants: ["linear","bold"],
+		component: StatusTodo,
+	},
+	{
 		name: "stay-ai",
 		pascalName: "StayAi",
 		category: "brands",
@@ -4170,6 +4342,14 @@ export const catalog: CatalogItem[] = [
 		tags: ["trending","growth","increase","up","profit","chart"],
 		variants: ["linear","bold"],
 		component: TrendingUp,
+	},
+	{
+		name: "triangle",
+		pascalName: "Triangle",
+		category: "objects",
+		tags: ["triangle","shape","geometry","polygon","three"],
+		variants: ["linear","bold"],
+		component: Triangle,
 	},
 	{
 		name: "triple-whale",
