@@ -1072,10 +1072,32 @@
 		"tags": ["layout", "align", "bottom", "position", "panel", "hugeicons"]
 	},
 	"layout-align-left": {
-		"tags": ["layout", "align", "left", "position", "panel", "hugeicons"]
+		"tags": [
+			"layout",
+			"align",
+			"left",
+			"position",
+			"panel",
+			"sidebar",
+			"toggle",
+			"collapse",
+			"expand",
+			"solar"
+		]
 	},
 	"layout-align-right": {
-		"tags": ["layout", "align", "right", "position", "panel", "hugeicons"]
+		"tags": [
+			"layout",
+			"align",
+			"right",
+			"position",
+			"panel",
+			"sidebar",
+			"toggle",
+			"collapse",
+			"expand",
+			"solar"
+		]
 	},
 	"layout-align-top": {
 		"tags": ["layout", "align", "top", "position", "panel", "hugeicons"]
