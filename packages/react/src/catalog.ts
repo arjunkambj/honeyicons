@@ -7,6 +7,8 @@ import { Add } from "./icons/add.js";
 import { Alarm } from "./icons/alarm.js";
 import { Album } from "./icons/album.js";
 import { AlertTriangle } from "./icons/alert-triangle.js";
+import { Alia } from "./icons/alia.js";
+import { AliaColor } from "./icons/alia-color.js";
 import { AlignCenterHorizontal } from "./icons/align-center-horizontal.js";
 import { Amazon } from "./icons/amazon.js";
 import { AmazonColor } from "./icons/amazon-color.js";
@@ -15,6 +17,7 @@ import { Anthropic } from "./icons/anthropic.js";
 import { Antigravity } from "./icons/antigravity.js";
 import { AntigravityColor } from "./icons/antigravity-color.js";
 import { AppWindow } from "./icons/app-window.js";
+import { Applovin } from "./icons/applovin.js";
 import { Archive } from "./icons/archive.js";
 import { ArchiveCheck } from "./icons/archive-check.js";
 import { ArchiveUp } from "./icons/archive-up.js";
@@ -145,6 +148,7 @@ import { EyeClosed } from "./icons/eye-closed.js";
 import { EyeOff } from "./icons/eye-off.js";
 import { Facebook } from "./icons/facebook.js";
 import { FacebookColor } from "./icons/facebook-color.js";
+import { Faire } from "./icons/faire.js";
 import { Figma } from "./icons/figma.js";
 import { FigmaColor } from "./icons/figma-color.js";
 import { File } from "./icons/file.js";
@@ -230,6 +234,8 @@ import { InstagramColor } from "./icons/instagram-color.js";
 import { Integration } from "./icons/integration.js";
 import { Intercom } from "./icons/intercom.js";
 import { Italic } from "./icons/italic.js";
+import { JudgeMe } from "./icons/judge-me.js";
+import { JudgeMeColor } from "./icons/judge-me-color.js";
 import { Kanban } from "./icons/kanban.js";
 import { Key } from "./icons/key.js";
 import { Keyboard } from "./icons/keyboard.js";
@@ -321,6 +327,8 @@ import { Paperclip } from "./icons/paperclip.js";
 import { Pause } from "./icons/pause.js";
 import { Pen } from "./icons/pen.js";
 import { Percent } from "./icons/percent.js";
+import { Perpetua } from "./icons/perpetua.js";
+import { PerpetuaColor } from "./icons/perpetua-color.js";
 import { Perplexity } from "./icons/perplexity.js";
 import { PerplexityColor } from "./icons/perplexity-color.js";
 import { Phone } from "./icons/phone.js";
@@ -365,6 +373,7 @@ import { Refresh } from "./icons/refresh.js";
 import { Reorder } from "./icons/reorder.js";
 import { Repeat } from "./icons/repeat.js";
 import { RepeatOne } from "./icons/repeat-one.js";
+import { Replo } from "./icons/replo.js";
 import { Reply } from "./icons/reply.js";
 import { ResourcesAdd } from "./icons/resources-add.js";
 import { Rewind } from "./icons/rewind.js";
@@ -513,6 +522,8 @@ import { VolumeOff } from "./icons/volume-off.js";
 import { Wallet } from "./icons/wallet.js";
 import { Waves } from "./icons/waves.js";
 import { Webcam } from "./icons/webcam.js";
+import { Webflow } from "./icons/webflow.js";
+import { WebflowColor } from "./icons/webflow-color.js";
 import { Webhook } from "./icons/webhook.js";
 import { Widget } from "./icons/widget.js";
 import { WidgetAdd } from "./icons/widget-add.js";
@@ -589,6 +600,22 @@ export const catalog: CatalogItem[] = [
 		component: AlertTriangle,
 	},
 	{
+		name: "alia",
+		pascalName: "Alia",
+		category: "brands",
+		tags: ["popups","quizzes","email","sms","shopify","brand"],
+		variants: ["linear","bold"],
+		component: Alia,
+	},
+	{
+		name: "alia-color",
+		pascalName: "AliaColor",
+		category: "brands",
+		tags: ["popups","quizzes","email","sms","shopify","brand","color"],
+		variants: ["linear","bold"],
+		component: AliaColor,
+	},
+	{
 		name: "align-center-horizontal",
 		pascalName: "AlignCenterHorizontal",
 		category: "layout",
@@ -651,6 +678,14 @@ export const catalog: CatalogItem[] = [
 		tags: ["app","window","browser","application","frame"],
 		variants: ["linear","bold"],
 		component: AppWindow,
+	},
+	{
+		name: "applovin",
+		pascalName: "Applovin",
+		category: "brands",
+		tags: ["ads","mobile","apps","marketing","brand"],
+		variants: ["linear","bold"],
+		component: Applovin,
 	},
 	{
 		name: "archive",
@@ -1695,6 +1730,14 @@ export const catalog: CatalogItem[] = [
 		component: FacebookColor,
 	},
 	{
+		name: "faire",
+		pascalName: "Faire",
+		category: "brands",
+		tags: ["wholesale","marketplace","retail","ecommerce","brand"],
+		variants: ["linear","bold"],
+		component: Faire,
+	},
+	{
 		name: "figma",
 		pascalName: "Figma",
 		category: "brands",
@@ -2373,6 +2416,22 @@ export const catalog: CatalogItem[] = [
 		tags: ["italic","text","format","editor","hugeicons"],
 		variants: ["linear","bold"],
 		component: Italic,
+	},
+	{
+		name: "judge-me",
+		pascalName: "JudgeMe",
+		category: "brands",
+		tags: ["reviews","ratings","shopify","ecommerce","brand"],
+		variants: ["linear","bold"],
+		component: JudgeMe,
+	},
+	{
+		name: "judge-me-color",
+		pascalName: "JudgeMeColor",
+		category: "brands",
+		tags: ["reviews","ratings","shopify","ecommerce","brand","color"],
+		variants: ["linear","bold"],
+		component: JudgeMeColor,
 	},
 	{
 		name: "kanban",
@@ -3103,6 +3162,22 @@ export const catalog: CatalogItem[] = [
 		component: Percent,
 	},
 	{
+		name: "perpetua",
+		pascalName: "Perpetua",
+		category: "brands",
+		tags: ["amazon","ads","advertising","bidding","brand"],
+		variants: ["linear","bold"],
+		component: Perpetua,
+	},
+	{
+		name: "perpetua-color",
+		pascalName: "PerpetuaColor",
+		category: "brands",
+		tags: ["amazon","ads","advertising","bidding","brand","color"],
+		variants: ["linear","bold"],
+		component: PerpetuaColor,
+	},
+	{
 		name: "perplexity",
 		pascalName: "Perplexity",
 		category: "brands",
@@ -3453,6 +3528,14 @@ export const catalog: CatalogItem[] = [
 		tags: ["repeat","loop","once","single","playback"],
 		variants: ["linear","bold"],
 		component: RepeatOne,
+	},
+	{
+		name: "replo",
+		pascalName: "Replo",
+		category: "brands",
+		tags: ["landing page","page builder","shopify","ecommerce","brand"],
+		variants: ["linear","bold"],
+		component: Replo,
 	},
 	{
 		name: "reply",
@@ -4638,6 +4721,22 @@ export const catalog: CatalogItem[] = [
 		tags: ["webcam","camera","video","meeting","device"],
 		variants: ["linear","bold"],
 		component: Webcam,
+	},
+	{
+		name: "webflow",
+		pascalName: "Webflow",
+		category: "brands",
+		tags: ["website","builder","no-code","cms","brand"],
+		variants: ["linear","bold"],
+		component: Webflow,
+	},
+	{
+		name: "webflow-color",
+		pascalName: "WebflowColor",
+		category: "brands",
+		tags: ["website","builder","no-code","cms","brand","color"],
+		variants: ["linear","bold"],
+		component: WebflowColor,
 	},
 	{
 		name: "webhook",
