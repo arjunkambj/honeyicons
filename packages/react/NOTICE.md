@@ -18,8 +18,9 @@ main designs at the user’s request. The source licenses below continue to appl
 
 At the user's request, `LayoutAlignLeft` and `LayoutAlignRight` are redrawn as
 sidebar toggles: a landscape frame with a short bar near one side. The frame
-reuses the Solar-derived `Keyboard` frame, so the Solar license below applies,
-and the bar is original Honeyicons geometry.
+is the Solar-derived `Keyboard` frame with its corners widened from 5.1 to 7
+units, closer to the softer corners of the other layout icons, so the Solar
+license below applies, and the bar is original Honeyicons geometry.
 
 ## November 30, 2026 status, priority, and shapes
 
