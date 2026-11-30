@@ -108,7 +108,7 @@ type KnownIssues = {
 // Marks have no object body, so they look right smaller than a full-size icon.
 const MARK_CATEGORIES = new Set(["arrows"]);
 const MARK_NAMES =
-	/^(add|close|minus|repeat-one|check|check-double|more-.+|menu|reorder|grip-.+|question-mark|percent|dollar|pause|play-mini|terminal|code|braces|variable|soundwave|waves|bold|italic|heading.*|type|text-.+|strikethrough|superscript|hashtag|slash|list|list-.+|indent|outdent|signal|volume-low|analytics|kanban|chart-line|sort-.+|flip-horizontal)$/;
+	/^(add|close|minus|repeat-one|check|check-double|more-.+|menu|reorder|grip-.+|question-mark|percent|dollar|pause|play-mini|terminal|code|braces|variable|soundwave|waves|bold|italic|heading.*|type|text-.+|strikethrough|superscript|hashtag|slash|list|list-.+|indent|outdent|signal|volume-low|analytics|kanban|chart-line|sort-.+|flip-horizontal|priority-(high|medium|low|none))$/;
 
 const isMark = (icon: IconFile) =>
 	MARK_CATEGORIES.has(icon.category) || MARK_NAMES.test(icon.name);
@@ -159,9 +159,14 @@ function asShipped(
 	return { svg, strokes };
 }
 
+// Faint parts, like the unfilled priority bars, still take up room, so
+// measurements treat them as solid. The look sheet keeps them faint.
+const opaque = (svg: string) =>
+	svg.replace(/\s(?:fill-|stroke-)?opacity="[^"]*"/g, "");
+
 /** One byte per pixel: 1 where the icon has ink. */
 function renderInk(svg: string) {
-	const { pixels } = new Resvg(svg, {
+	const { pixels } = new Resvg(opaque(svg), {
 		fitTo: { mode: "width", value: SIDE },
 		font: { loadSystemFonts: false },
 	}).render();
@@ -547,7 +552,7 @@ const FIT_MARGIN = 12;
 function measureWide(svg: string): Box {
 	const units = 24 + 2 * FIT_MARGIN;
 	const side = units * UNIT;
-	const wide = svg.replace(
+	const wide = opaque(svg).replace(
 		'viewBox="0 0 24 24"',
 		`viewBox="${-FIT_MARGIN} ${-FIT_MARGIN} ${units} ${units}"`,
 	);

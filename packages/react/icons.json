@@ -3432,6 +3432,22 @@
 		]
 	},
 	{
+		"name": "hexagon",
+		"export": "Hexagon",
+		"category": "objects",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"hexagon",
+			"shape",
+			"geometry",
+			"polygon",
+			"six"
+		]
+	},
+	{
 		"name": "history",
 		"export": "History",
 		"category": "time",
@@ -4926,6 +4942,22 @@
 		]
 	},
 	{
+		"name": "octagon",
+		"export": "Octagon",
+		"category": "objects",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"octagon",
+			"shape",
+			"geometry",
+			"polygon",
+			"eight"
+		]
+	},
+	{
 		"name": "octagon-x",
 		"export": "OctagonX",
 		"category": "status",
@@ -5531,6 +5563,87 @@
 			"paper",
 			"document",
 			"solar"
+		]
+	},
+	{
+		"name": "priority-high",
+		"export": "PriorityHigh",
+		"category": "status",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"priority",
+			"high",
+			"bars",
+			"importance",
+			"level"
+		]
+	},
+	{
+		"name": "priority-low",
+		"export": "PriorityLow",
+		"category": "status",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"priority",
+			"low",
+			"bars",
+			"importance",
+			"level"
+		]
+	},
+	{
+		"name": "priority-medium",
+		"export": "PriorityMedium",
+		"category": "status",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"priority",
+			"medium",
+			"bars",
+			"importance",
+			"level"
+		]
+	},
+	{
+		"name": "priority-none",
+		"export": "PriorityNone",
+		"category": "status",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"priority",
+			"none",
+			"no-priority",
+			"dashes",
+			"unset"
+		]
+	},
+	{
+		"name": "priority-urgent",
+		"export": "PriorityUrgent",
+		"category": "status",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"priority",
+			"urgent",
+			"alert",
+			"exclamation",
+			"important",
+			"critical"
 		]
 	},
 	{
@@ -6794,6 +6907,243 @@
 		]
 	},
 	{
+		"name": "status-backlog",
+		"export": "StatusBacklog",
+		"category": "status",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"status",
+			"circle",
+			"progress",
+			"workflow",
+			"backlog",
+			"dashed",
+			"later",
+			"queue",
+			"waiting"
+		]
+	},
+	{
+		"name": "status-blocked",
+		"export": "StatusBlocked",
+		"category": "status",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"status",
+			"circle",
+			"progress",
+			"workflow",
+			"blocked",
+			"minus",
+			"stopped",
+			"drop"
+		]
+	},
+	{
+		"name": "status-cancelled",
+		"export": "StatusCancelled",
+		"category": "status",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"status",
+			"circle",
+			"progress",
+			"workflow",
+			"cancelled",
+			"canceled",
+			"discarded",
+			"x",
+			"closed"
+		]
+	},
+	{
+		"name": "status-checking",
+		"export": "StatusChecking",
+		"category": "status",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"status",
+			"circle",
+			"progress",
+			"workflow",
+			"checking",
+			"review",
+			"testing",
+			"quarter",
+			"rechecking"
+		]
+	},
+	{
+		"name": "status-done",
+		"export": "StatusDone",
+		"category": "status",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"status",
+			"circle",
+			"progress",
+			"workflow",
+			"done",
+			"complete",
+			"finished",
+			"check",
+			"success"
+		]
+	},
+	{
+		"name": "status-draft",
+		"export": "StatusDraft",
+		"category": "status",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"status",
+			"circle",
+			"progress",
+			"workflow",
+			"draft",
+			"dotted",
+			"idea",
+			"unsent"
+		]
+	},
+	{
+		"name": "status-in-progress",
+		"export": "StatusInProgress",
+		"category": "status",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"status",
+			"circle",
+			"progress",
+			"workflow",
+			"in-progress",
+			"half",
+			"started",
+			"working",
+			"doing"
+		]
+	},
+	{
+		"name": "status-paused",
+		"export": "StatusPaused",
+		"category": "status",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"status",
+			"circle",
+			"progress",
+			"workflow",
+			"paused",
+			"hold",
+			"on-hold",
+			"pause"
+		]
+	},
+	{
+		"name": "status-question",
+		"export": "StatusQuestion",
+		"category": "status",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"status",
+			"circle",
+			"progress",
+			"workflow",
+			"question",
+			"help",
+			"unknown",
+			"decide",
+			"ask"
+		]
+	},
+	{
+		"name": "status-ready",
+		"export": "StatusReady",
+		"category": "status",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"status",
+			"circle",
+			"progress",
+			"workflow",
+			"ready",
+			"dot",
+			"active",
+			"live",
+			"send"
+		]
+	},
+	{
+		"name": "status-snoozed",
+		"export": "StatusSnoozed",
+		"category": "status",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"status",
+			"circle",
+			"progress",
+			"workflow",
+			"snoozed",
+			"later",
+			"deferred",
+			"clock",
+			"remind"
+		]
+	},
+	{
+		"name": "status-todo",
+		"export": "StatusTodo",
+		"category": "status",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"status",
+			"circle",
+			"progress",
+			"workflow",
+			"todo",
+			"to-do",
+			"open",
+			"not-started",
+			"empty"
+		]
+	},
+	{
 		"name": "stay-ai",
 		"export": "StayAi",
 		"category": "brands",
@@ -7440,6 +7790,22 @@
 			"up",
 			"profit",
 			"chart"
+		]
+	},
+	{
+		"name": "triangle",
+		"export": "Triangle",
+		"category": "objects",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"triangle",
+			"shape",
+			"geometry",
+			"polygon",
+			"three"
 		]
 	},
 	{

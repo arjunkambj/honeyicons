@@ -22,6 +22,15 @@ is the Solar-derived `Keyboard` frame with its corners widened from 5.1 to 7
 units, closer to the softer corners of the other layout icons, so the Solar
 license below applies, and the bar is original Honeyicons geometry.
 
+## November 30, 2026 status, priority, and shapes
+
+The `Status*` circles, the `Priority*` bars and dashes, `Hexagon`, and
+`Octagon` are original Honeyicons geometry. `StatusQuestion` uses the
+Honeyicons `QuestionMark` glyph at a smaller size. `Triangle` reuses the
+Solar-derived `AlertTriangle` frame and `PriorityUrgent` reuses the
+Solar-derived `InfoSquare` frame, so the Solar license below applies to those
+two.
+
 ## September 27, 2026 smoothness and consistency review
 
 At the user's request, `Star`, `Pin`, and `VerifiedCheck` are rebuilt as
