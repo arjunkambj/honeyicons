@@ -79,6 +79,41 @@
 		]
 	},
 	{
+		"name": "alia",
+		"export": "Alia",
+		"category": "brands",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"popups",
+			"quizzes",
+			"email",
+			"sms",
+			"shopify",
+			"brand"
+		]
+	},
+	{
+		"name": "alia-color",
+		"export": "AliaColor",
+		"category": "brands",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"popups",
+			"quizzes",
+			"email",
+			"sms",
+			"shopify",
+			"brand",
+			"color"
+		]
+	},
+	{
 		"name": "align-center-horizontal",
 		"export": "AlignCenterHorizontal",
 		"category": "layout",
@@ -206,6 +241,22 @@
 			"browser",
 			"application",
 			"frame"
+		]
+	},
+	{
+		"name": "applovin",
+		"export": "Applovin",
+		"category": "brands",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"ads",
+			"mobile",
+			"apps",
+			"marketing",
+			"brand"
 		]
 	},
 	{
@@ -2359,6 +2410,22 @@
 		]
 	},
 	{
+		"name": "faire",
+		"export": "Faire",
+		"category": "brands",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"wholesale",
+			"marketplace",
+			"retail",
+			"ecommerce",
+			"brand"
+		]
+	},
+	{
 		"name": "figma",
 		"export": "Figma",
 		"category": "brands",
@@ -3741,6 +3808,39 @@
 			"format",
 			"editor",
 			"hugeicons"
+		]
+	},
+	{
+		"name": "judge-me",
+		"export": "JudgeMe",
+		"category": "brands",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"reviews",
+			"ratings",
+			"shopify",
+			"ecommerce",
+			"brand"
+		]
+	},
+	{
+		"name": "judge-me-color",
+		"export": "JudgeMeColor",
+		"category": "brands",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"reviews",
+			"ratings",
+			"shopify",
+			"ecommerce",
+			"brand",
+			"color"
 		]
 	},
 	{
@@ -5232,6 +5332,39 @@
 		]
 	},
 	{
+		"name": "perpetua",
+		"export": "Perpetua",
+		"category": "brands",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"amazon",
+			"ads",
+			"advertising",
+			"bidding",
+			"brand"
+		]
+	},
+	{
+		"name": "perpetua-color",
+		"export": "PerpetuaColor",
+		"category": "brands",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"amazon",
+			"ads",
+			"advertising",
+			"bidding",
+			"brand",
+			"color"
+		]
+	},
+	{
 		"name": "perplexity",
 		"export": "Perplexity",
 		"category": "brands",
@@ -5925,6 +6058,22 @@
 			"once",
 			"single",
 			"playback"
+		]
+	},
+	{
+		"name": "replo",
+		"export": "Replo",
+		"category": "brands",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"landing page",
+			"page builder",
+			"shopify",
+			"ecommerce",
+			"brand"
 		]
 	},
 	{
@@ -8385,6 +8534,39 @@
 			"video",
 			"meeting",
 			"device"
+		]
+	},
+	{
+		"name": "webflow",
+		"export": "Webflow",
+		"category": "brands",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"website",
+			"builder",
+			"no-code",
+			"cms",
+			"brand"
+		]
+	},
+	{
+		"name": "webflow-color",
+		"export": "WebflowColor",
+		"category": "brands",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"website",
+			"builder",
+			"no-code",
+			"cms",
+			"brand",
+			"color"
 		]
 	},
 	{

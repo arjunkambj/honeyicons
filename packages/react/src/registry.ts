@@ -5,6 +5,8 @@ import { Add } from "./icons/add.js";
 import { Alarm } from "./icons/alarm.js";
 import { Album } from "./icons/album.js";
 import { AlertTriangle } from "./icons/alert-triangle.js";
+import { Alia } from "./icons/alia.js";
+import { AliaColor } from "./icons/alia-color.js";
 import { AlignCenterHorizontal } from "./icons/align-center-horizontal.js";
 import { Amazon } from "./icons/amazon.js";
 import { AmazonColor } from "./icons/amazon-color.js";
@@ -13,6 +15,7 @@ import { Anthropic } from "./icons/anthropic.js";
 import { Antigravity } from "./icons/antigravity.js";
 import { AntigravityColor } from "./icons/antigravity-color.js";
 import { AppWindow } from "./icons/app-window.js";
+import { Applovin } from "./icons/applovin.js";
 import { Archive } from "./icons/archive.js";
 import { ArchiveCheck } from "./icons/archive-check.js";
 import { ArchiveUp } from "./icons/archive-up.js";
@@ -143,6 +146,7 @@ import { EyeClosed } from "./icons/eye-closed.js";
 import { EyeOff } from "./icons/eye-off.js";
 import { Facebook } from "./icons/facebook.js";
 import { FacebookColor } from "./icons/facebook-color.js";
+import { Faire } from "./icons/faire.js";
 import { Figma } from "./icons/figma.js";
 import { FigmaColor } from "./icons/figma-color.js";
 import { File } from "./icons/file.js";
@@ -228,6 +232,8 @@ import { InstagramColor } from "./icons/instagram-color.js";
 import { Integration } from "./icons/integration.js";
 import { Intercom } from "./icons/intercom.js";
 import { Italic } from "./icons/italic.js";
+import { JudgeMe } from "./icons/judge-me.js";
+import { JudgeMeColor } from "./icons/judge-me-color.js";
 import { Kanban } from "./icons/kanban.js";
 import { Key } from "./icons/key.js";
 import { Keyboard } from "./icons/keyboard.js";
@@ -319,6 +325,8 @@ import { Paperclip } from "./icons/paperclip.js";
 import { Pause } from "./icons/pause.js";
 import { Pen } from "./icons/pen.js";
 import { Percent } from "./icons/percent.js";
+import { Perpetua } from "./icons/perpetua.js";
+import { PerpetuaColor } from "./icons/perpetua-color.js";
 import { Perplexity } from "./icons/perplexity.js";
 import { PerplexityColor } from "./icons/perplexity-color.js";
 import { Phone } from "./icons/phone.js";
@@ -363,6 +371,7 @@ import { Refresh } from "./icons/refresh.js";
 import { Reorder } from "./icons/reorder.js";
 import { Repeat } from "./icons/repeat.js";
 import { RepeatOne } from "./icons/repeat-one.js";
+import { Replo } from "./icons/replo.js";
 import { Reply } from "./icons/reply.js";
 import { ResourcesAdd } from "./icons/resources-add.js";
 import { Rewind } from "./icons/rewind.js";
@@ -511,6 +520,8 @@ import { VolumeOff } from "./icons/volume-off.js";
 import { Wallet } from "./icons/wallet.js";
 import { Waves } from "./icons/waves.js";
 import { Webcam } from "./icons/webcam.js";
+import { Webflow } from "./icons/webflow.js";
+import { WebflowColor } from "./icons/webflow-color.js";
 import { Webhook } from "./icons/webhook.js";
 import { Widget } from "./icons/widget.js";
 import { WidgetAdd } from "./icons/widget-add.js";
@@ -538,6 +549,8 @@ export const icons = {
 	"alarm": Alarm,
 	"album": Album,
 	"alert-triangle": AlertTriangle,
+	"alia": Alia,
+	"alia-color": AliaColor,
 	"align-center-horizontal": AlignCenterHorizontal,
 	"amazon": Amazon,
 	"amazon-color": AmazonColor,
@@ -546,6 +559,7 @@ export const icons = {
 	"antigravity": Antigravity,
 	"antigravity-color": AntigravityColor,
 	"app-window": AppWindow,
+	"applovin": Applovin,
 	"archive": Archive,
 	"archive-check": ArchiveCheck,
 	"archive-alt": ArchiveCheck,
@@ -678,6 +692,7 @@ export const icons = {
 	"eye-off": EyeOff,
 	"facebook": Facebook,
 	"facebook-color": FacebookColor,
+	"faire": Faire,
 	"figma": Figma,
 	"figma-color": FigmaColor,
 	"file": File,
@@ -763,6 +778,8 @@ export const icons = {
 	"integration": Integration,
 	"intercom": Intercom,
 	"italic": Italic,
+	"judge-me": JudgeMe,
+	"judge-me-color": JudgeMeColor,
 	"kanban": Kanban,
 	"key": Key,
 	"keyboard": Keyboard,
@@ -854,6 +871,8 @@ export const icons = {
 	"pause": Pause,
 	"pen": Pen,
 	"percent": Percent,
+	"perpetua": Perpetua,
+	"perpetua-color": PerpetuaColor,
 	"perplexity": Perplexity,
 	"perplexity-color": PerplexityColor,
 	"phone": Phone,
@@ -898,6 +917,7 @@ export const icons = {
 	"reorder": Reorder,
 	"repeat": Repeat,
 	"repeat-one": RepeatOne,
+	"replo": Replo,
 	"reply": Reply,
 	"resources-add": ResourcesAdd,
 	"rewind": Rewind,
@@ -1047,6 +1067,8 @@ export const icons = {
 	"wallet": Wallet,
 	"waves": Waves,
 	"webcam": Webcam,
+	"webflow": Webflow,
+	"webflow-color": WebflowColor,
 	"webhook": Webhook,
 	"widget": Widget,
 	"widget-add": WidgetAdd,
@@ -1077,6 +1099,8 @@ export type IconVariantMap = {
 	"alarm": "linear" | "bold";
 	"album": "linear" | "bold";
 	"alert-triangle": "linear" | "bold";
+	"alia": "linear" | "bold";
+	"alia-color": "linear" | "bold";
 	"align-center-horizontal": "linear" | "bold";
 	"amazon": "linear" | "bold";
 	"amazon-color": "linear" | "bold";
@@ -1085,6 +1109,7 @@ export type IconVariantMap = {
 	"antigravity": "linear" | "bold";
 	"antigravity-color": "linear" | "bold";
 	"app-window": "linear" | "bold";
+	"applovin": "linear" | "bold";
 	"archive": "linear" | "bold";
 	"archive-check": "linear" | "bold";
 	"archive-alt": "linear" | "bold";
@@ -1217,6 +1242,7 @@ export type IconVariantMap = {
 	"eye-off": "linear" | "bold";
 	"facebook": "linear" | "bold";
 	"facebook-color": "linear" | "bold";
+	"faire": "linear" | "bold";
 	"figma": "linear" | "bold";
 	"figma-color": "linear" | "bold";
 	"file": "linear" | "bold";
@@ -1302,6 +1328,8 @@ export type IconVariantMap = {
 	"integration": "linear" | "bold";
 	"intercom": "linear" | "bold";
 	"italic": "linear" | "bold";
+	"judge-me": "linear" | "bold";
+	"judge-me-color": "linear" | "bold";
 	"kanban": "linear" | "bold";
 	"key": "linear" | "bold";
 	"keyboard": "linear" | "bold";
@@ -1393,6 +1421,8 @@ export type IconVariantMap = {
 	"pause": "linear" | "bold";
 	"pen": "linear" | "bold";
 	"percent": "linear" | "bold";
+	"perpetua": "linear" | "bold";
+	"perpetua-color": "linear" | "bold";
 	"perplexity": "linear" | "bold";
 	"perplexity-color": "linear" | "bold";
 	"phone": "linear" | "bold";
@@ -1437,6 +1467,7 @@ export type IconVariantMap = {
 	"reorder": "linear" | "bold";
 	"repeat": "linear" | "bold";
 	"repeat-one": "linear" | "bold";
+	"replo": "linear" | "bold";
 	"reply": "linear" | "bold";
 	"resources-add": "linear" | "bold";
 	"rewind": "linear" | "bold";
@@ -1586,6 +1617,8 @@ export type IconVariantMap = {
 	"wallet": "linear" | "bold";
 	"waves": "linear" | "bold";
 	"webcam": "linear" | "bold";
+	"webflow": "linear" | "bold";
+	"webflow-color": "linear" | "bold";
 	"webhook": "linear" | "bold";
 	"widget": "linear" | "bold";
 	"widget-add": "linear" | "bold";

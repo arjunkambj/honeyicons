@@ -22,6 +22,12 @@
 			"danger"
 		]
 	},
+	"alia": {
+		"tags": ["popups", "quizzes", "email", "sms", "shopify", "brand"]
+	},
+	"alia-color": {
+		"tags": ["popups", "quizzes", "email", "sms", "shopify", "brand", "color"]
+	},
 	"align-center-horizontal": {
 		"tags": ["align", "center", "horizontal", "distribute", "canvas"]
 	},
@@ -61,6 +67,9 @@
 	},
 	"app-window": {
 		"tags": ["app", "window", "browser", "application", "frame"]
+	},
+	"applovin": {
+		"tags": ["ads", "mobile", "apps", "marketing", "brand"]
 	},
 	"archive": {
 		"tags": [
@@ -714,6 +723,9 @@
 	"facebook-color": {
 		"tags": ["meta", "social", "brand", "color"]
 	},
+	"faire": {
+		"tags": ["wholesale", "marketplace", "retail", "ecommerce", "brand"]
+	},
 	"figma": {
 		"tags": ["figma", "design", "brand", "solar"]
 	},
@@ -1039,6 +1051,12 @@
 	},
 	"italic": {
 		"tags": ["italic", "text", "format", "editor", "hugeicons"]
+	},
+	"judge-me": {
+		"tags": ["reviews", "ratings", "shopify", "ecommerce", "brand"]
+	},
+	"judge-me-color": {
+		"tags": ["reviews", "ratings", "shopify", "ecommerce", "brand", "color"]
 	},
 	"kanban": {
 		"tags": ["kanban", "board", "columns", "tasks", "workflow"]
@@ -1456,6 +1474,12 @@
 	"percent": {
 		"tags": ["percent", "discount", "rate", "sale", "percentage"]
 	},
+	"perpetua": {
+		"tags": ["amazon", "ads", "advertising", "bidding", "brand"]
+	},
+	"perpetua-color": {
+		"tags": ["amazon", "ads", "advertising", "bidding", "brand", "color"]
+	},
 	"perplexity": {
 		"tags": ["brand", "perplexity", "ai", "search"]
 	},
@@ -1608,6 +1632,9 @@
 	},
 	"repeat-one": {
 		"tags": ["repeat", "loop", "once", "single", "playback"]
+	},
+	"replo": {
+		"tags": ["landing page", "page builder", "shopify", "ecommerce", "brand"]
 	},
 	"reply": {
 		"tags": ["reply", "respond", "message", "arrow", "left"]
@@ -2332,6 +2359,12 @@
 	},
 	"webcam": {
 		"tags": ["webcam", "camera", "video", "meeting", "device"]
+	},
+	"webflow": {
+		"tags": ["website", "builder", "no-code", "cms", "brand"]
+	},
+	"webflow-color": {
+		"tags": ["website", "builder", "no-code", "cms", "brand", "color"]
 	},
 	"webhook": {
 		"tags": ["webhook", "hook", "event", "integration", "api", "hugeicons"]

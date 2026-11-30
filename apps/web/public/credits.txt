@@ -525,6 +525,39 @@ bubble `#5724E9` and the eyes white.
 [intercom.com](https://www.intercom.com) to 19 units wide. Intercom's mark is
 one color, so it has no color version. Linear and bold share each drawing.
 
+## Perpetua, Replo, Webflow, AppLovin, Judge.me, Alia, and Faire
+
+`Perpetua` scales the looped P from the header logo on
+[perpetua.io](https://perpetua.io) to 21.6 units tall. `PerpetuaColor` paints it
+`#6366F1`, the logo's own color.
+
+`Replo` scales the mark from the header logo on
+[replo.app](https://www.replo.app) to 20 units wide, with its cut-out centre.
+Replo's mark is one color, so it has no color version.
+
+`Webflow` scales the W from the header logo on [webflow.com](https://webflow.com)
+to 21.6 units wide. `WebflowColor` paints it Webflow's blue, `#146EF5`.
+
+`Applovin` scales the mark from the icon on
+[applovin.com](https://www.applovin.com), without its white backdrop, to 21.6
+units wide. AppLovin's mark is one color, so it has no color version.
+
+`JudgeMe` scales the tile and its cut-out check from the logo on
+[judge.me](https://judge.me) to 19 units wide, with its own small corners.
+`JudgeMeColor` paints it `#3EB2A3`. The check stays open, as in the logo.
+
+`Alia` takes the two-part mark from the logo on
+[aliapopups.com](https://www.aliapopups.com) and cuts it from a 19-unit tile
+with `Skio`'s corners. The mark spans 15.4 units, a little wider than in the
+app icon, so its centre stays open at 16px. `AliaColor` paints the tile
+`#0D2232` and the mark `#E5FF66`, as the app icon does.
+
+`Faire` takes the F from the wordmark on [faire.com](https://www.faire.com) and
+cuts it from a 19-unit tile with `Skio`'s corners, as Faire's app icon sets it.
+The F stands 10.6 units tall, a little larger than in the icon, so it still
+reads at 16px. Faire's mark is one color, so it has no color version. Linear and
+bold share each drawing.
+
 Brand names and logos are trademarks of their respective owners and appear
 here only to identify their products.
 
