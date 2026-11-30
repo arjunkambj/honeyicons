@@ -3886,7 +3886,11 @@
 			"left",
 			"position",
 			"panel",
-			"hugeicons"
+			"sidebar",
+			"toggle",
+			"collapse",
+			"expand",
+			"solar"
 		]
 	},
 	{
@@ -3903,7 +3907,11 @@
 			"right",
 			"position",
 			"panel",
-			"hugeicons"
+			"sidebar",
+			"toggle",
+			"collapse",
+			"expand",
+			"solar"
 		]
 	},
 	{

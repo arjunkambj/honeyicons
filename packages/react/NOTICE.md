@@ -14,6 +14,13 @@ their Alt variants share perpendicular bar handles and rounded strokes:
 three tracks for the main icons and two for Alt, following the Hugeicons-derived
 main designs at the user’s request. The source licenses below continue to apply.
 
+## November 30, 2026 sidebar toggles
+
+At the user's request, `LayoutAlignLeft` and `LayoutAlignRight` are redrawn as
+sidebar toggles: a landscape frame with a short bar near one side. The frame
+reuses the Solar-derived `Keyboard` frame, so the Solar license below applies,
+and the bar is original Honeyicons geometry.
+
 ## September 27, 2026 smoothness and consistency review
 
 At the user's request, `Star`, `Pin`, and `VerifiedCheck` are rebuilt as
@@ -276,8 +283,7 @@ under the MIT license reproduced below. Source paths are preserved; component
 keys and per-path stroke weights are removed so they inherit the standard
 Honeyicons stroke and rounded caps and joins.
 
-`LayoutAlignBottom`, `LayoutAlignLeft`, `LayoutAlignRight`, `LayoutAlignTop`,
-and `Navigation` use the corresponding `LayoutAlign*Icon` and
+`LayoutAlignBottom`, `LayoutAlignTop`, and `Navigation` use the corresponding `LayoutAlign*Icon` and
 `Navigation03Icon` exports from `@hugeicons/core-free-icons` 4.3.5 under the
 MIT license reproduced below. Source paths are preserved; component keys and
 per-path stroke weights are removed so they inherit the standard Honeyicons
