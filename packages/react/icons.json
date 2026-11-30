@@ -3886,6 +3886,10 @@
 			"left",
 			"position",
 			"panel",
+			"sidebar",
+			"toggle",
+			"collapse",
+			"expand",
 			"hugeicons"
 		]
 	},
@@ -3903,6 +3907,10 @@
 			"right",
 			"position",
 			"panel",
+			"sidebar",
+			"toggle",
+			"collapse",
+			"expand",
 			"hugeicons"
 		]
 	},

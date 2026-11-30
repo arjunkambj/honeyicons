@@ -14,6 +14,13 @@ their Alt variants share perpendicular bar handles and rounded strokes:
 three tracks for the main icons and two for Alt, following the Hugeicons-derived
 main designs at the user’s request. The source licenses below continue to apply.
 
+## November 30, 2026 sidebar toggles
+
+At the user's request, `LayoutAlignLeft` and `LayoutAlignRight` are redrawn as
+sidebar toggles: a landscape frame with a short bar near one side. The frame
+reuses the Solar-derived `Keyboard` frame, so the Solar license below applies,
+and the bar is original Honeyicons geometry.
+
 ## September 27, 2026 smoothness and consistency review
 
 At the user's request, `Star`, `Pin`, and `VerifiedCheck` are rebuilt as
