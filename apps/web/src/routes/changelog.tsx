@@ -1,4 +1,15 @@
 import {
+	Alia,
+	AliaColor,
+	Applovin,
+	Faire,
+	JudgeMe,
+	JudgeMeColor,
+	Perpetua,
+	PerpetuaColor,
+	Replo,
+	Webflow,
+	WebflowColor,
 	Attentive,
 	AttentiveColor,
 	Gorgias,
@@ -89,6 +100,10 @@ import { DocsShell } from "@/components/docs/docs-shell";
 import { PageActions } from "@/components/page-header";
 
 const sections = [
+	{
+		id: "version-0027",
+		label: "0.0.27 · Perpetua, Replo, Webflow, AppLovin, Judge.me, Alia, Faire",
+	},
 	{ id: "version-0026", label: "0.0.26 · Status, priority, and shapes" },
 	{ id: "version-0025", label: "0.0.25 · Sidebar toggles" },
 	{ id: "version-0024", label: "0.0.24 · Icons that match the set" },
@@ -138,6 +153,20 @@ const addedIcons = [
 		description: "Invite someone or create an account.",
 	},
 	{ name: "Card", Icon: Card, description: "Cards, billing, and payments." },
+] as const;
+
+const version0027Highlights = [
+	{ name: "Perpetua", Icon: Perpetua },
+	{ name: "PerpetuaColor", Icon: PerpetuaColor },
+	{ name: "Replo", Icon: Replo },
+	{ name: "Webflow", Icon: Webflow },
+	{ name: "WebflowColor", Icon: WebflowColor },
+	{ name: "Applovin", Icon: Applovin },
+	{ name: "JudgeMe", Icon: JudgeMe },
+	{ name: "JudgeMeColor", Icon: JudgeMeColor },
+	{ name: "Alia", Icon: Alia },
+	{ name: "AliaColor", Icon: AliaColor },
+	{ name: "Faire", Icon: Faire },
 ] as const;
 
 const version0020Highlights = [
@@ -278,6 +307,56 @@ function ChangelogPage() {
 				description="New icons and fixes in each release of @honeyicons/react, newest first."
 				toc={sections}
 			>
+				<section
+					aria-labelledby="version-0027"
+					className="border-t border-border pt-8"
+				>
+					<time
+						dateTime="2026-11-30"
+						className="text-label text-muted-foreground"
+					>
+						November 30, 2026
+					</time>
+					<h2
+						id="version-0027"
+						className="mt-2 scroll-mt-32 font-semibold text-heading lg:scroll-mt-24"
+					>
+						0.0.27 · Perpetua, Replo, Webflow, AppLovin, Judge.me, Alia, and
+						Faire
+					</h2>
+					<ul className="mt-6 flex flex-wrap gap-2">
+						{version0027Highlights.map(({ name, Icon }) => (
+							<li
+								key={name}
+								title={name}
+								className="flex size-12 items-center justify-center surface rounded-xl"
+							>
+								<Icon size={24} aria-label={name} />
+							</li>
+						))}
+					</ul>
+					<ul className="mt-6 flex list-disc flex-col gap-2 pl-6 text-body text-muted-foreground">
+						<li>
+							Perpetua joins as its looped P, with a color version in Perpetua
+							purple.
+						</li>
+						<li>
+							Webflow joins as its W, with a color version in Webflow blue.
+						</li>
+						<li>
+							Judge.me joins as its tile with the check cut out, with a color
+							version in Judge.me teal.
+						</li>
+						<li>
+							Alia joins as its tile with the two-part mark cut out, with a
+							color version in Alia navy and lime.
+						</li>
+						<li>
+							Replo, AppLovin, and Faire join too. Their logos are one color, so
+							they have no color versions.
+						</li>
+					</ul>
+				</section>
 				<section
 					aria-labelledby="version-0026"
 					className="border-t border-border pt-8"
