@@ -209,6 +209,7 @@ import { Heading3 } from "./icons/heading-3.js";
 import { Headphones } from "./icons/headphones.js";
 import { Heart } from "./icons/heart.js";
 import { HermesAgent } from "./icons/hermes-agent.js";
+import { Hexagon } from "./icons/hexagon.js";
 import { History } from "./icons/history.js";
 import { Home } from "./icons/home.js";
 import { HomeAngle } from "./icons/home-angle.js";
@@ -300,6 +301,7 @@ import { Npm } from "./icons/npm.js";
 import { NpmColor } from "./icons/npm-color.js";
 import { Nvidia } from "./icons/nvidia.js";
 import { NvidiaColor } from "./icons/nvidia-color.js";
+import { Octagon } from "./icons/octagon.js";
 import { OctagonX } from "./icons/octagon-x.js";
 import { Omnisend } from "./icons/omnisend.js";
 import { OneText } from "./icons/one-text.js";
@@ -338,6 +340,11 @@ import { PostscriptColor } from "./icons/postscript-color.js";
 import { Power } from "./icons/power.js";
 import { Presentation } from "./icons/presentation.js";
 import { Printer } from "./icons/printer.js";
+import { PriorityHigh } from "./icons/priority-high.js";
+import { PriorityLow } from "./icons/priority-low.js";
+import { PriorityMedium } from "./icons/priority-medium.js";
+import { PriorityNone } from "./icons/priority-none.js";
+import { PriorityUrgent } from "./icons/priority-urgent.js";
 import { Puzzle } from "./icons/puzzle.js";
 import { QrCode } from "./icons/qr-code.js";
 import { QuestionMark } from "./icons/question-mark.js";
@@ -415,6 +422,18 @@ import { SpinnerWave } from "./icons/spinner-wave.js";
 import { SquarePen } from "./icons/square-pen.js";
 import { Star } from "./icons/star.js";
 import { StarOff } from "./icons/star-off.js";
+import { StatusBacklog } from "./icons/status-backlog.js";
+import { StatusBlocked } from "./icons/status-blocked.js";
+import { StatusCancelled } from "./icons/status-cancelled.js";
+import { StatusChecking } from "./icons/status-checking.js";
+import { StatusDone } from "./icons/status-done.js";
+import { StatusDraft } from "./icons/status-draft.js";
+import { StatusInProgress } from "./icons/status-in-progress.js";
+import { StatusPaused } from "./icons/status-paused.js";
+import { StatusQuestion } from "./icons/status-question.js";
+import { StatusReady } from "./icons/status-ready.js";
+import { StatusSnoozed } from "./icons/status-snoozed.js";
+import { StatusTodo } from "./icons/status-todo.js";
 import { StayAi } from "./icons/stay-ai.js";
 import { StayAiColor } from "./icons/stay-ai-color.js";
 import { Sticker } from "./icons/sticker.js";
@@ -455,6 +474,7 @@ import { TransferVertical } from "./icons/transfer-vertical.js";
 import { Trash } from "./icons/trash.js";
 import { TrendingDown } from "./icons/trending-down.js";
 import { TrendingUp } from "./icons/trending-up.js";
+import { Triangle } from "./icons/triangle.js";
 import { TripleWhale } from "./icons/triple-whale.js";
 import { TripleWhaleColor } from "./icons/triple-whale-color.js";
 import { Trophy } from "./icons/trophy.js";
@@ -724,6 +744,7 @@ export const icons = {
 	"headphones": Headphones,
 	"heart": Heart,
 	"hermes-agent": HermesAgent,
+	"hexagon": Hexagon,
 	"history": History,
 	"home": Home,
 	"home-angle": HomeAngle,
@@ -815,6 +836,7 @@ export const icons = {
 	"npm-color": NpmColor,
 	"nvidia": Nvidia,
 	"nvidia-color": NvidiaColor,
+	"octagon": Octagon,
 	"octagon-x": OctagonX,
 	"omnisend": Omnisend,
 	"one-text": OneText,
@@ -853,6 +875,11 @@ export const icons = {
 	"power": Power,
 	"presentation": Presentation,
 	"printer": Printer,
+	"priority-high": PriorityHigh,
+	"priority-low": PriorityLow,
+	"priority-medium": PriorityMedium,
+	"priority-none": PriorityNone,
+	"priority-urgent": PriorityUrgent,
 	"puzzle": Puzzle,
 	"qr-code": QrCode,
 	"question-mark": QuestionMark,
@@ -931,6 +958,18 @@ export const icons = {
 	"square-pen": SquarePen,
 	"star": Star,
 	"star-off": StarOff,
+	"status-backlog": StatusBacklog,
+	"status-blocked": StatusBlocked,
+	"status-cancelled": StatusCancelled,
+	"status-checking": StatusChecking,
+	"status-done": StatusDone,
+	"status-draft": StatusDraft,
+	"status-in-progress": StatusInProgress,
+	"status-paused": StatusPaused,
+	"status-question": StatusQuestion,
+	"status-ready": StatusReady,
+	"status-snoozed": StatusSnoozed,
+	"status-todo": StatusTodo,
 	"stay-ai": StayAi,
 	"stay-ai-color": StayAiColor,
 	"sticker": Sticker,
@@ -971,6 +1010,7 @@ export const icons = {
 	"trash": Trash,
 	"trending-down": TrendingDown,
 	"trending-up": TrendingUp,
+	"triangle": Triangle,
 	"triple-whale": TripleWhale,
 	"triple-whale-color": TripleWhaleColor,
 	"trophy": Trophy,
@@ -1243,6 +1283,7 @@ export type IconVariantMap = {
 	"headphones": "linear" | "bold";
 	"heart": "linear" | "bold";
 	"hermes-agent": "linear" | "bold";
+	"hexagon": "linear" | "bold";
 	"history": "linear" | "bold";
 	"home": "linear" | "bold";
 	"home-angle": "linear" | "bold";
@@ -1334,6 +1375,7 @@ export type IconVariantMap = {
 	"npm-color": "linear" | "bold";
 	"nvidia": "linear" | "bold";
 	"nvidia-color": "linear" | "bold";
+	"octagon": "linear" | "bold";
 	"octagon-x": "linear" | "bold";
 	"omnisend": "linear" | "bold";
 	"one-text": "linear" | "bold";
@@ -1372,6 +1414,11 @@ export type IconVariantMap = {
 	"power": "linear" | "bold";
 	"presentation": "linear" | "bold";
 	"printer": "linear" | "bold";
+	"priority-high": "linear" | "bold";
+	"priority-low": "linear" | "bold";
+	"priority-medium": "linear" | "bold";
+	"priority-none": "linear" | "bold";
+	"priority-urgent": "linear" | "bold";
 	"puzzle": "linear" | "bold";
 	"qr-code": "linear" | "bold";
 	"question-mark": "linear" | "bold";
@@ -1450,6 +1497,18 @@ export type IconVariantMap = {
 	"square-pen": "linear" | "bold";
 	"star": "linear" | "bold";
 	"star-off": "linear" | "bold";
+	"status-backlog": "linear" | "bold";
+	"status-blocked": "linear" | "bold";
+	"status-cancelled": "linear" | "bold";
+	"status-checking": "linear" | "bold";
+	"status-done": "linear" | "bold";
+	"status-draft": "linear" | "bold";
+	"status-in-progress": "linear" | "bold";
+	"status-paused": "linear" | "bold";
+	"status-question": "linear" | "bold";
+	"status-ready": "linear" | "bold";
+	"status-snoozed": "linear" | "bold";
+	"status-todo": "linear" | "bold";
 	"stay-ai": "linear" | "bold";
 	"stay-ai-color": "linear" | "bold";
 	"sticker": "linear" | "bold";
@@ -1490,6 +1549,7 @@ export type IconVariantMap = {
 	"trash": "linear" | "bold";
 	"trending-down": "linear" | "bold";
 	"trending-up": "linear" | "bold";
+	"triangle": "linear" | "bold";
 	"triple-whale": "linear" | "bold";
 	"triple-whale-color": "linear" | "bold";
 	"trophy": "linear" | "bold";

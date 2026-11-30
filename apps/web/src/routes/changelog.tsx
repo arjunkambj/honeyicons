@@ -89,6 +89,7 @@ import { DocsShell } from "@/components/docs/docs-shell";
 import { PageActions } from "@/components/page-header";
 
 const sections = [
+	{ id: "version-0026", label: "0.0.26 · Status, priority, and shapes" },
 	{ id: "version-0025", label: "0.0.25 · Sidebar toggles" },
 	{ id: "version-0024", label: "0.0.24 · Icons that match the set" },
 	{ id: "version-0023", label: "0.0.23 · Lighter linear icons" },
@@ -277,6 +278,45 @@ function ChangelogPage() {
 				description="New icons and fixes in each release of @honeyicons/react, newest first."
 				toc={sections}
 			>
+				<section
+					aria-labelledby="version-0026"
+					className="border-t border-border pt-8"
+				>
+					<time
+						dateTime="2026-11-30"
+						className="text-label text-muted-foreground"
+					>
+						November 30, 2026
+					</time>
+					<h2
+						id="version-0026"
+						className="mt-2 scroll-mt-32 font-semibold text-heading lg:scroll-mt-24"
+					>
+						0.0.26 · Status, priority, and shapes
+					</h2>
+					<ul className="mt-6 flex list-disc flex-col gap-2 pl-6 text-body text-muted-foreground">
+						<li>
+							Twelve status circles for task lists: StatusDraft, StatusBacklog,
+							StatusTodo, StatusInProgress, StatusChecking, StatusDone,
+							StatusCancelled, StatusSnoozed, StatusPaused, StatusReady,
+							StatusBlocked, and StatusQuestion.
+						</li>
+						<li>
+							In bold, the rings stay open so you can still tell how far along
+							each one is. StatusDone turns into a solid circle with the check
+							cut out.
+						</li>
+						<li>
+							PriorityHigh, PriorityMedium, and PriorityLow show three rising
+							bars, with the unused ones faint. PriorityNone is three short
+							dashes, and PriorityUrgent is a square with an exclamation mark.
+						</li>
+						<li>
+							Triangle, Hexagon, and Octagon outline shapes. Use bold for the
+							filled shape.
+						</li>
+					</ul>
+				</section>
 				<section
 					aria-labelledby="version-0025"
 					className="border-t border-border pt-8"

@@ -43,6 +43,16 @@ Handles are perpendicular bars that join the track on one side and leave a clear
 
 Icons with an arrow, including cloud transfers and import and export, reuse the curved arrowhead. Scale the complete arrowhead and keep its curved tip.
 
+## Status circles
+
+`status-*` share a ring of radius 10, the same as `clock`. Marks stay within radius 6 of the centre: pies and the ready dot are filled, everything else is a 1.6 line. `status-draft` is 12 dots of radius 1 at 9.8, and `status-backlog` is 8 arcs 2.4 long.
+
+How much of the ring is filled is the status, so bold keeps the ring open: the same drawing at 1.8, with dots growing to 1.1. Only `status-done` fills, as a disc with the check cut out 1.8 wide.
+
+## Priority
+
+`priority-high`, `-medium`, and `-low` are three rising 1.6 bars. Bars that are off use `opacity="0.3"`. The check measures them as solid, so the box stays the same across the three. `priority-none` is three short dashes on the same columns. `priority-urgent` is the `info-square` frame with an exclamation mark, and its bold is the filled square with the mark cut out.
+
 ## Spinners
 
 `spinner` and `spinner-arc` are a 1.5 ring drawn as filled outlines, lighter than the 1.6 line on purpose. The check skips spinners because they're made of faint, animated parts, so look at them by eye.
