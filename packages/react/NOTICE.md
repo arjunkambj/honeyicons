@@ -283,8 +283,7 @@ under the MIT license reproduced below. Source paths are preserved; component
 keys and per-path stroke weights are removed so they inherit the standard
 Honeyicons stroke and rounded caps and joins.
 
-`LayoutAlignBottom`, `LayoutAlignLeft`, `LayoutAlignRight`, `LayoutAlignTop`,
-and `Navigation` use the corresponding `LayoutAlign*Icon` and
+`LayoutAlignBottom`, `LayoutAlignTop`, and `Navigation` use the corresponding `LayoutAlign*Icon` and
 `Navigation03Icon` exports from `@hugeicons/core-free-icons` 4.3.5 under the
 MIT license reproduced below. Source paths are preserved; component keys and
 per-path stroke weights are removed so they inherit the standard Honeyicons
