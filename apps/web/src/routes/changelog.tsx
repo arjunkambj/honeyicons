@@ -315,6 +315,10 @@ function ChangelogPage() {
 							Triangle, Hexagon, and Octagon outline shapes. Use bold for the
 							filled shape.
 						</li>
+						<li>
+							LayoutAlignLeft and LayoutAlignRight keep their wide frame, with
+							softer corners that match the other layout icons.
+						</li>
 					</ul>
 				</section>
 				<section
