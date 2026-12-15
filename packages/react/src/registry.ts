@@ -147,11 +147,13 @@ import { EyeOff } from "./icons/eye-off.js";
 import { Facebook } from "./icons/facebook.js";
 import { FacebookColor } from "./icons/facebook-color.js";
 import { Faire } from "./icons/faire.js";
+import { FastForward } from "./icons/fast-forward.js";
 import { Figma } from "./icons/figma.js";
 import { FigmaColor } from "./icons/figma-color.js";
 import { File } from "./icons/file.js";
 import { FileAdd } from "./icons/file-add.js";
 import { FileArchive } from "./icons/file-archive.js";
+import { FileCheck } from "./icons/file-check.js";
 import { FileCode } from "./icons/file-code.js";
 import { FileImage } from "./icons/file-image.js";
 import { FileRemove } from "./icons/file-remove.js";
@@ -164,8 +166,10 @@ import { Filter } from "./icons/filter.js";
 import { Fingerprint } from "./icons/fingerprint.js";
 import { Flag } from "./icons/flag.js";
 import { FlipHorizontal } from "./icons/flip-horizontal.js";
+import { FlipVertical } from "./icons/flip-vertical.js";
 import { Folder } from "./icons/folder.js";
 import { FolderAdd } from "./icons/folder-add.js";
+import { FolderCheck } from "./icons/folder-check.js";
 import { FolderLock } from "./icons/folder-lock.js";
 import { FolderOpen } from "./icons/folder-open.js";
 import { FolderRemove } from "./icons/folder-remove.js";
@@ -392,7 +396,9 @@ import { Send } from "./icons/send.js";
 import { Server } from "./icons/server.js";
 import { Settings } from "./icons/settings.js";
 import { Share } from "./icons/share.js";
+import { Shield } from "./icons/shield.js";
 import { ShieldAdd } from "./icons/shield-add.js";
+import { ShieldCheck } from "./icons/shield-check.js";
 import { Shopify } from "./icons/shopify.js";
 import { ShopifyColor } from "./icons/shopify-color.js";
 import { ShoppingBag } from "./icons/shopping-bag.js";
@@ -693,11 +699,13 @@ export const icons = {
 	"facebook": Facebook,
 	"facebook-color": FacebookColor,
 	"faire": Faire,
+	"fast-forward": FastForward,
 	"figma": Figma,
 	"figma-color": FigmaColor,
 	"file": File,
 	"file-add": FileAdd,
 	"file-archive": FileArchive,
+	"file-check": FileCheck,
 	"file-code": FileCode,
 	"file-image": FileImage,
 	"file-remove": FileRemove,
@@ -710,8 +718,10 @@ export const icons = {
 	"fingerprint": Fingerprint,
 	"flag": Flag,
 	"flip-horizontal": FlipHorizontal,
+	"flip-vertical": FlipVertical,
 	"folder": Folder,
 	"folder-add": FolderAdd,
+	"folder-check": FolderCheck,
 	"folder-lock": FolderLock,
 	"folder-open": FolderOpen,
 	"folder-remove": FolderRemove,
@@ -938,7 +948,9 @@ export const icons = {
 	"server": Server,
 	"settings": Settings,
 	"share": Share,
+	"shield": Shield,
 	"shield-add": ShieldAdd,
+	"shield-check": ShieldCheck,
 	"shopify": Shopify,
 	"shopify-color": ShopifyColor,
 	"shopping-bag": ShoppingBag,
@@ -1243,11 +1255,13 @@ export type IconVariantMap = {
 	"facebook": "linear" | "bold";
 	"facebook-color": "linear" | "bold";
 	"faire": "linear" | "bold";
+	"fast-forward": "linear" | "bold";
 	"figma": "linear" | "bold";
 	"figma-color": "linear" | "bold";
 	"file": "linear" | "bold";
 	"file-add": "linear" | "bold";
 	"file-archive": "linear" | "bold";
+	"file-check": "linear" | "bold";
 	"file-code": "linear" | "bold";
 	"file-image": "linear" | "bold";
 	"file-remove": "linear" | "bold";
@@ -1260,8 +1274,10 @@ export type IconVariantMap = {
 	"fingerprint": "linear" | "bold";
 	"flag": "linear" | "bold";
 	"flip-horizontal": "linear" | "bold";
+	"flip-vertical": "linear" | "bold";
 	"folder": "linear" | "bold";
 	"folder-add": "linear" | "bold";
+	"folder-check": "linear" | "bold";
 	"folder-lock": "linear" | "bold";
 	"folder-open": "linear" | "bold";
 	"folder-remove": "linear" | "bold";
@@ -1488,7 +1504,9 @@ export type IconVariantMap = {
 	"server": "linear" | "bold";
 	"settings": "linear" | "bold";
 	"share": "linear" | "bold";
+	"shield": "linear" | "bold";
 	"shield-add": "linear" | "bold";
+	"shield-check": "linear" | "bold";
 	"shopify": "linear" | "bold";
 	"shopify-color": "linear" | "bold";
 	"shopping-bag": "linear" | "bold";

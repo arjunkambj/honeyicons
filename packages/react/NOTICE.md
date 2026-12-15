@@ -14,6 +14,20 @@ their Alt variants share perpendicular bar handles and rounded strokes:
 three tracks for the main icons and two for Alt, following the Hugeicons-derived
 main designs at the user’s request. The source licenses below continue to apply.
 
+## December 15, 2026 additions and matching frames
+
+`FastForward` mirrors `Rewind` and `FlipVertical` rotates `FlipHorizontal`.
+Both use original Honeyicons geometry under the MIT License, as do the
+new check marks and the `Octagon` frame used in `OctagonX`.
+
+`Shield` and `ShieldCheck` use the Solar **Shield Plus** frame from
+`ShieldAdd`. `FileCheck` uses the Solar-derived `File` frame. `ArchiveCheck`
+and `ArchiveUp` now use the Solar-derived `Archive` frame. The Solar
+attribution and CC BY 4.0 license below apply to these adaptations.
+`ArchiveUp` keeps its Hugeicons-derived arrowhead under the MIT License.
+`FolderCheck` uses the Lucide-derived `Folder` frame under the ISC License
+reproduced below.
+
 ## November 30, 2026 sidebar toggles
 
 At the user's request, `LayoutAlignLeft` and `LayoutAlignRight` are redrawn as
