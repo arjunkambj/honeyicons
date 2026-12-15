@@ -726,6 +726,9 @@
 	"faire": {
 		"tags": ["wholesale", "marketplace", "retail", "ecommerce", "brand"]
 	},
+	"fast-forward": {
+		"tags": ["fast", "forward", "seek", "skip", "media", "playback"]
+	},
 	"figma": {
 		"tags": ["figma", "design", "brand", "solar"]
 	},
@@ -740,6 +743,17 @@
 	},
 	"file-archive": {
 		"tags": ["file", "archive", "zip", "compressed", "package"]
+	},
+	"file-check": {
+		"tags": [
+			"file",
+			"document",
+			"check",
+			"approved",
+			"done",
+			"verified",
+			"solar"
+		]
 	},
 	"file-code": {
 		"tags": ["document", "code", "source", "programming", "code-file", "solar"]
@@ -784,11 +798,17 @@
 	"flip-horizontal": {
 		"tags": ["flip", "mirror", "horizontal", "reflect", "transform"]
 	},
+	"flip-vertical": {
+		"tags": ["flip", "mirror", "vertical", "reflect", "transform"]
+	},
 	"folder": {
 		"tags": ["folder", "directory", "files", "storage"]
 	},
 	"folder-add": {
 		"tags": ["folder", "directory", "create", "new", "plus"]
+	},
+	"folder-check": {
+		"tags": ["folder", "directory", "check", "approved", "done", "verified"]
 	},
 	"folder-lock": {
 		"tags": ["folder", "lock", "private", "secure", "protected"]
@@ -1704,6 +1724,9 @@
 	"share": {
 		"tags": ["send", "social", "link", "solar"]
 	},
+	"shield": {
+		"tags": ["shield", "protect", "protection", "security", "safe", "solar"]
+	},
 	"shield-add": {
 		"tags": [
 			"shield",
@@ -1712,6 +1735,17 @@
 			"protect",
 			"security",
 			"shield-plus",
+			"solar"
+		]
+	},
+	"shield-check": {
+		"tags": [
+			"shield",
+			"check",
+			"security",
+			"verified",
+			"protected",
+			"safe",
 			"solar"
 		]
 	},

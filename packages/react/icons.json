@@ -2426,6 +2426,23 @@
 		]
 	},
 	{
+		"name": "fast-forward",
+		"export": "FastForward",
+		"category": "media",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"fast",
+			"forward",
+			"seek",
+			"skip",
+			"media",
+			"playback"
+		]
+	},
+	{
 		"name": "figma",
 		"export": "Figma",
 		"category": "brands",
@@ -2503,6 +2520,24 @@
 			"zip",
 			"compressed",
 			"package"
+		]
+	},
+	{
+		"name": "file-check",
+		"export": "FileCheck",
+		"category": "files",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"file",
+			"document",
+			"check",
+			"approved",
+			"done",
+			"verified",
+			"solar"
 		]
 	},
 	{
@@ -2704,6 +2739,22 @@
 		]
 	},
 	{
+		"name": "flip-vertical",
+		"export": "FlipVertical",
+		"category": "editor",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"flip",
+			"mirror",
+			"vertical",
+			"reflect",
+			"transform"
+		]
+	},
+	{
 		"name": "folder",
 		"export": "Folder",
 		"category": "files",
@@ -2732,6 +2783,23 @@
 			"create",
 			"new",
 			"plus"
+		]
+	},
+	{
+		"name": "folder-check",
+		"export": "FolderCheck",
+		"category": "files",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"folder",
+			"directory",
+			"check",
+			"approved",
+			"done",
+			"verified"
 		]
 	},
 	{
@@ -6399,6 +6467,23 @@
 		]
 	},
 	{
+		"name": "shield",
+		"export": "Shield",
+		"category": "security",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"shield",
+			"protect",
+			"protection",
+			"security",
+			"safe",
+			"solar"
+		]
+	},
+	{
 		"name": "shield-add",
 		"export": "ShieldAdd",
 		"category": "security",
@@ -6413,6 +6498,24 @@
 			"protect",
 			"security",
 			"shield-plus",
+			"solar"
+		]
+	},
+	{
+		"name": "shield-check",
+		"export": "ShieldCheck",
+		"category": "security",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"shield",
+			"check",
+			"security",
+			"verified",
+			"protected",
+			"safe",
 			"solar"
 		]
 	},
