@@ -149,11 +149,13 @@ import { EyeOff } from "./icons/eye-off.js";
 import { Facebook } from "./icons/facebook.js";
 import { FacebookColor } from "./icons/facebook-color.js";
 import { Faire } from "./icons/faire.js";
+import { FastForward } from "./icons/fast-forward.js";
 import { Figma } from "./icons/figma.js";
 import { FigmaColor } from "./icons/figma-color.js";
 import { File } from "./icons/file.js";
 import { FileAdd } from "./icons/file-add.js";
 import { FileArchive } from "./icons/file-archive.js";
+import { FileCheck } from "./icons/file-check.js";
 import { FileCode } from "./icons/file-code.js";
 import { FileImage } from "./icons/file-image.js";
 import { FileRemove } from "./icons/file-remove.js";
@@ -166,8 +168,10 @@ import { Filter } from "./icons/filter.js";
 import { Fingerprint } from "./icons/fingerprint.js";
 import { Flag } from "./icons/flag.js";
 import { FlipHorizontal } from "./icons/flip-horizontal.js";
+import { FlipVertical } from "./icons/flip-vertical.js";
 import { Folder } from "./icons/folder.js";
 import { FolderAdd } from "./icons/folder-add.js";
+import { FolderCheck } from "./icons/folder-check.js";
 import { FolderLock } from "./icons/folder-lock.js";
 import { FolderOpen } from "./icons/folder-open.js";
 import { FolderRemove } from "./icons/folder-remove.js";
@@ -394,7 +398,9 @@ import { Send } from "./icons/send.js";
 import { Server } from "./icons/server.js";
 import { Settings } from "./icons/settings.js";
 import { Share } from "./icons/share.js";
+import { Shield } from "./icons/shield.js";
 import { ShieldAdd } from "./icons/shield-add.js";
+import { ShieldCheck } from "./icons/shield-check.js";
 import { Shopify } from "./icons/shopify.js";
 import { ShopifyColor } from "./icons/shopify-color.js";
 import { ShoppingBag } from "./icons/shopping-bag.js";
@@ -1738,6 +1744,14 @@ export const catalog: CatalogItem[] = [
 		component: Faire,
 	},
 	{
+		name: "fast-forward",
+		pascalName: "FastForward",
+		category: "media",
+		tags: ["fast","forward","seek","skip","media","playback"],
+		variants: ["linear","bold"],
+		component: FastForward,
+	},
+	{
 		name: "figma",
 		pascalName: "Figma",
 		category: "brands",
@@ -1776,6 +1790,14 @@ export const catalog: CatalogItem[] = [
 		tags: ["file","archive","zip","compressed","package"],
 		variants: ["linear","bold"],
 		component: FileArchive,
+	},
+	{
+		name: "file-check",
+		pascalName: "FileCheck",
+		category: "files",
+		tags: ["file","document","check","approved","done","verified","solar"],
+		variants: ["linear","bold"],
+		component: FileCheck,
 	},
 	{
 		name: "file-code",
@@ -1874,6 +1896,14 @@ export const catalog: CatalogItem[] = [
 		component: FlipHorizontal,
 	},
 	{
+		name: "flip-vertical",
+		pascalName: "FlipVertical",
+		category: "editor",
+		tags: ["flip","mirror","vertical","reflect","transform"],
+		variants: ["linear","bold"],
+		component: FlipVertical,
+	},
+	{
 		name: "folder",
 		pascalName: "Folder",
 		category: "files",
@@ -1888,6 +1918,14 @@ export const catalog: CatalogItem[] = [
 		tags: ["folder","directory","create","new","plus"],
 		variants: ["linear","bold"],
 		component: FolderAdd,
+	},
+	{
+		name: "folder-check",
+		pascalName: "FolderCheck",
+		category: "files",
+		tags: ["folder","directory","check","approved","done","verified"],
+		variants: ["linear","bold"],
+		component: FolderCheck,
 	},
 	{
 		name: "folder-lock",
@@ -3698,12 +3736,28 @@ export const catalog: CatalogItem[] = [
 		component: Share,
 	},
 	{
+		name: "shield",
+		pascalName: "Shield",
+		category: "security",
+		tags: ["shield","protect","protection","security","safe","solar"],
+		variants: ["linear","bold"],
+		component: Shield,
+	},
+	{
 		name: "shield-add",
 		pascalName: "ShieldAdd",
 		category: "security",
 		tags: ["shield","plus","add","protect","security","shield-plus","solar"],
 		variants: ["linear","bold"],
 		component: ShieldAdd,
+	},
+	{
+		name: "shield-check",
+		pascalName: "ShieldCheck",
+		category: "security",
+		tags: ["shield","check","security","verified","protected","safe","solar"],
+		variants: ["linear","bold"],
+		component: ShieldCheck,
 	},
 	{
 		name: "shopify",

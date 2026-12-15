@@ -47,8 +47,12 @@ import {
 	CloudRain,
 	Download,
 	EyeOff,
+	FastForward,
+	FileCheck,
 	Film,
+	FlipVertical,
 	Folder,
+	FolderCheck,
 	FolderOpen,
 	GeminiColor,
 	Globe,
@@ -72,6 +76,8 @@ import {
 	MetaColor,
 	Receipt,
 	Rocket,
+	Shield,
+	ShieldCheck,
 	Shopify,
 	ShopifyColor,
 	SlackColor,
@@ -100,6 +106,7 @@ import { DocsShell } from "@/components/docs/docs-shell";
 import { PageActions } from "@/components/page-header";
 
 const sections = [
+	{ id: "version-0028", label: "0.0.28 · Six new icons and matching frames" },
 	{
 		id: "version-0027",
 		label: "0.0.27 · Perpetua, Replo, Webflow, AppLovin, Judge.me, Alia, Faire",
@@ -153,6 +160,15 @@ const addedIcons = [
 		description: "Invite someone or create an account.",
 	},
 	{ name: "Card", Icon: Card, description: "Cards, billing, and payments." },
+] as const;
+
+const version0028Highlights = [
+	{ name: "FastForward", Icon: FastForward },
+	{ name: "FlipVertical", Icon: FlipVertical },
+	{ name: "Shield", Icon: Shield },
+	{ name: "ShieldCheck", Icon: ShieldCheck },
+	{ name: "FileCheck", Icon: FileCheck },
+	{ name: "FolderCheck", Icon: FolderCheck },
 ] as const;
 
 const version0027Highlights = [
@@ -307,6 +323,52 @@ function ChangelogPage() {
 				description="New icons and fixes in each release of @honeyicons/react, newest first."
 				toc={sections}
 			>
+				<section
+					aria-labelledby="version-0028"
+					className="border-t border-border pt-8"
+				>
+					<time
+						dateTime="2026-12-15"
+						className="text-label text-muted-foreground"
+					>
+						December 15, 2026
+					</time>
+					<h2
+						id="version-0028"
+						className="mt-2 scroll-mt-32 font-semibold text-heading lg:scroll-mt-24"
+					>
+						0.0.28 · Six new icons and matching frames
+					</h2>
+					<ul className="mt-6 flex flex-wrap gap-2">
+						{version0028Highlights.map(({ name, Icon }) => (
+							<li
+								key={name}
+								title={name}
+								className="flex size-12 items-center justify-center surface rounded-xl"
+							>
+								<Icon size={24} aria-label={name} />
+							</li>
+						))}
+					</ul>
+					<ul className="mt-6 flex list-disc flex-col gap-2 pl-6 text-body text-muted-foreground">
+						<li>
+							FastForward pairs with Rewind, and FlipVertical pairs with
+							FlipHorizontal.
+						</li>
+						<li>
+							Shield joins ShieldAdd. ShieldCheck, FileCheck, and FolderCheck
+							add a check mark inside each shape.
+						</li>
+						<li>
+							ArchiveCheck and ArchiveUp now share the lid and corners of
+							Archive. OctagonX has the same rounded corners as Octagon.
+						</li>
+						<li>
+							Share, Usb, and FolderLock no longer show dark spots where lines
+							meet when you use a translucent color.
+						</li>
+					</ul>
+				</section>
 				<section
 					aria-labelledby="version-0027"
 					className="border-t border-border pt-8"
