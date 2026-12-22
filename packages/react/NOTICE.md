@@ -18,13 +18,13 @@ main designs at the user’s request. The source licenses below continue to appl
 
 These 23 icons are drawn for Honeyicons. Lucide showed what each one should
 depict, and no Lucide source paths are reused. `AlertCircle`, `InfoCircle`,
-`Chats`, `Plug`, `PlugOff`, `Wrench`, `Cpu`, `HardDrive`, `Flask`, `ListTree`,
+`Plug`, `PlugOff`, `Wrench`, `Cpu`, `HardDrive`, `Flask`, `ListTree`,
 `ListAdd`, and `Paintbrush` are original Honeyicons geometry.
 
 The rest reuse existing Honeyicons shapes, so the licenses of those shapes
 below continue to apply:
 
-- `ChatAdd` and `ChatQuestion` use the Hugeicons-derived `Chat` bubble.
+- `ChatAdd`, `ChatQuestion`, and `Chats` use the Hugeicons-derived `Chat` bubble.
 - `ArrowUpCircle` and `TextWrap` use the Hugeicons-derived curved arrowhead.
 - `FolderGit` uses the Lucide-derived `Folder` frame.
 - `FileDiff` uses the Solar-derived `File` frame.
