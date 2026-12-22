@@ -61,6 +61,24 @@
 		]
 	},
 	{
+		"name": "alert-circle",
+		"export": "AlertCircle",
+		"category": "status",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"alert",
+			"warning",
+			"error",
+			"important",
+			"exclamation",
+			"circle",
+			"notice"
+		]
+	},
+	{
 		"name": "alert-triangle",
 		"export": "AlertTriangle",
 		"category": "status",
@@ -416,6 +434,24 @@
 			"navigation",
 			"arrow-up-02",
 			"hugeicons"
+		]
+	},
+	{
+		"name": "arrow-up-circle",
+		"export": "ArrowUpCircle",
+		"category": "arrows",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"arrow",
+			"up",
+			"circle",
+			"upload",
+			"update",
+			"upgrade",
+			"send"
 		]
 	},
 	{
@@ -1041,6 +1077,24 @@
 		]
 	},
 	{
+		"name": "calendar-clock",
+		"export": "CalendarClock",
+		"category": "time",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"calendar",
+			"clock",
+			"schedule",
+			"scheduled",
+			"time",
+			"date",
+			"event"
+		]
+	},
+	{
 		"name": "calendar-mark",
 		"export": "CalendarMark",
 		"category": "time",
@@ -1327,6 +1381,61 @@
 			"comment",
 			"chat-01",
 			"solar"
+		]
+	},
+	{
+		"name": "chat-add",
+		"export": "ChatAdd",
+		"category": "chat",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"chat",
+			"message",
+			"comment",
+			"bubble",
+			"new",
+			"add",
+			"plus",
+			"conversation"
+		]
+	},
+	{
+		"name": "chat-question",
+		"export": "ChatQuestion",
+		"category": "chat",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"chat",
+			"message",
+			"question",
+			"help",
+			"ask",
+			"support",
+			"bubble"
+		]
+	},
+	{
+		"name": "chats",
+		"export": "Chats",
+		"category": "chat",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"chat",
+			"messages",
+			"conversation",
+			"discussion",
+			"bubbles",
+			"comments",
+			"threads"
 		]
 	},
 	{
@@ -1946,6 +2055,23 @@
 		]
 	},
 	{
+		"name": "cpu",
+		"export": "Cpu",
+		"category": "devices",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"cpu",
+			"chip",
+			"processor",
+			"hardware",
+			"computer",
+			"performance"
+		]
+	},
+	{
 		"name": "crop",
 		"export": "Crop",
 		"category": "editor",
@@ -2558,6 +2684,25 @@
 		]
 	},
 	{
+		"name": "file-diff",
+		"export": "FileDiff",
+		"category": "files",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"file",
+			"diff",
+			"changes",
+			"compare",
+			"plus",
+			"minus",
+			"patch",
+			"document"
+		]
+	},
+	{
 		"name": "file-image",
 		"export": "FileImage",
 		"category": "files",
@@ -2723,6 +2868,24 @@
 		]
 	},
 	{
+		"name": "flask",
+		"export": "Flask",
+		"category": "objects",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"flask",
+			"beaker",
+			"experiment",
+			"lab",
+			"beta",
+			"test",
+			"science"
+		]
+	},
+	{
 		"name": "flip-horizontal",
 		"export": "FlipHorizontal",
 		"category": "editor",
@@ -2800,6 +2963,24 @@
 			"approved",
 			"done",
 			"verified"
+		]
+	},
+	{
+		"name": "folder-git",
+		"export": "FolderGit",
+		"category": "files",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"folder",
+			"git",
+			"branch",
+			"worktree",
+			"repository",
+			"repo",
+			"version-control"
 		]
 	},
 	{
@@ -3161,6 +3342,42 @@
 		]
 	},
 	{
+		"name": "git-pull-request-closed",
+		"export": "GitPullRequestClosed",
+		"category": "development",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"git",
+			"pull-request",
+			"pr",
+			"closed",
+			"rejected",
+			"cancelled",
+			"version-control"
+		]
+	},
+	{
+		"name": "git-pull-request-draft",
+		"export": "GitPullRequestDraft",
+		"category": "development",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"git",
+			"pull-request",
+			"pr",
+			"draft",
+			"unfinished",
+			"review",
+			"version-control"
+		]
+	},
+	{
 		"name": "github",
 		"export": "Github",
 		"category": "brands",
@@ -3436,6 +3653,23 @@
 			"hello",
 			"greeting",
 			"waving"
+		]
+	},
+	{
+		"name": "hard-drive",
+		"export": "HardDrive",
+		"category": "devices",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"hard-drive",
+			"disk",
+			"storage",
+			"drive",
+			"hardware",
+			"computer"
 		]
 	},
 	{
@@ -3779,6 +4013,23 @@
 			"nest",
 			"text",
 			"tab"
+		]
+	},
+	{
+		"name": "info-circle",
+		"export": "InfoCircle",
+		"category": "status",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"info",
+			"information",
+			"about",
+			"help",
+			"details",
+			"circle"
 		]
 	},
 	{
@@ -4274,6 +4525,24 @@
 		]
 	},
 	{
+		"name": "list-add",
+		"export": "ListAdd",
+		"category": "editor",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"list",
+			"add",
+			"plus",
+			"new",
+			"queue",
+			"append",
+			"item"
+		]
+	},
+	{
 		"name": "list-checks",
 		"export": "ListChecks",
 		"category": "editor",
@@ -4353,6 +4622,23 @@
 			"numbered",
 			"steps",
 			"sequence"
+		]
+	},
+	{
+		"name": "list-tree",
+		"export": "ListTree",
+		"category": "editor",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"list",
+			"tree",
+			"outline",
+			"hierarchy",
+			"nested",
+			"structure"
 		]
 	},
 	{
@@ -5301,6 +5587,24 @@
 		]
 	},
 	{
+		"name": "paintbrush",
+		"export": "Paintbrush",
+		"category": "editor",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"paintbrush",
+			"brush",
+			"paint",
+			"art",
+			"theme",
+			"appearance",
+			"design"
+		]
+	},
+	{
 		"name": "palette",
 		"export": "Palette",
 		"category": "editor",
@@ -5650,6 +5954,43 @@
 			"music",
 			"tracks",
 			"media"
+		]
+	},
+	{
+		"name": "plug",
+		"export": "Plug",
+		"category": "devices",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"plug",
+			"power",
+			"electric",
+			"connect",
+			"plugin",
+			"extension",
+			"socket"
+		]
+	},
+	{
+		"name": "plug-off",
+		"export": "PlugOff",
+		"category": "devices",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"plug",
+			"off",
+			"unplug",
+			"unplugged",
+			"disconnect",
+			"disconnected",
+			"power",
+			"offline"
 		]
 	},
 	{
@@ -6520,6 +6861,41 @@
 		]
 	},
 	{
+		"name": "shield-off",
+		"export": "ShieldOff",
+		"category": "security",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"shield",
+			"off",
+			"unprotected",
+			"insecure",
+			"disabled",
+			"security"
+		]
+	},
+	{
+		"name": "shield-question",
+		"export": "ShieldQuestion",
+		"category": "security",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"shield",
+			"question",
+			"unknown",
+			"permission",
+			"approval",
+			"security",
+			"help"
+		]
+	},
+	{
 		"name": "shopify",
 		"export": "Shopify",
 		"category": "brands",
@@ -7352,7 +7728,10 @@
 			"dot",
 			"active",
 			"live",
-			"send"
+			"send",
+			"circle-dot",
+			"issue",
+			"open"
 		]
 	},
 	{
@@ -7853,6 +8232,23 @@
 			"format",
 			"editor",
 			"hugeicons"
+		]
+	},
+	{
+		"name": "text-wrap",
+		"export": "TextWrap",
+		"category": "editor",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"text",
+			"wrap",
+			"line-wrap",
+			"word-wrap",
+			"return",
+			"editor"
 		]
 	},
 	{
@@ -8823,6 +9219,24 @@
 			"code",
 			"editor",
 			"brand"
+		]
+	},
+	{
+		"name": "wrench",
+		"export": "Wrench",
+		"category": "objects",
+		"variants": [
+			"linear",
+			"bold"
+		],
+		"tags": [
+			"wrench",
+			"spanner",
+			"tool",
+			"fix",
+			"repair",
+			"settings",
+			"build"
 		]
 	},
 	{

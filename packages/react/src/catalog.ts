@@ -6,6 +6,7 @@ import { Activity } from "./icons/activity.js";
 import { Add } from "./icons/add.js";
 import { Alarm } from "./icons/alarm.js";
 import { Album } from "./icons/album.js";
+import { AlertCircle } from "./icons/alert-circle.js";
 import { AlertTriangle } from "./icons/alert-triangle.js";
 import { Alia } from "./icons/alia.js";
 import { AliaColor } from "./icons/alia-color.js";
@@ -27,6 +28,7 @@ import { ArrowDownRight } from "./icons/arrow-down-right.js";
 import { ArrowLeft } from "./icons/arrow-left.js";
 import { ArrowRight } from "./icons/arrow-right.js";
 import { ArrowUp } from "./icons/arrow-up.js";
+import { ArrowUpCircle } from "./icons/arrow-up-circle.js";
 import { ArrowUpLeft } from "./icons/arrow-up-left.js";
 import { ArrowUpRight } from "./icons/arrow-up-right.js";
 import { AtSign } from "./icons/at-sign.js";
@@ -65,6 +67,7 @@ import { Calculator } from "./icons/calculator.js";
 import { Calendar } from "./icons/calendar.js";
 import { CalendarAdd } from "./icons/calendar-add.js";
 import { CalendarCheck } from "./icons/calendar-check.js";
+import { CalendarClock } from "./icons/calendar-clock.js";
 import { CalendarMark } from "./icons/calendar-mark.js";
 import { CalendarRange } from "./icons/calendar-range.js";
 import { CalendarRemove } from "./icons/calendar-remove.js";
@@ -82,6 +85,9 @@ import { ChartCandlestick } from "./icons/chart-candlestick.js";
 import { ChartLine } from "./icons/chart-line.js";
 import { ChartPie } from "./icons/chart-pie.js";
 import { Chat } from "./icons/chat.js";
+import { ChatAdd } from "./icons/chat-add.js";
+import { ChatQuestion } from "./icons/chat-question.js";
+import { Chats } from "./icons/chats.js";
 import { Check } from "./icons/check.js";
 import { CheckDouble } from "./icons/check-double.js";
 import { ChevronDown } from "./icons/chevron-down.js";
@@ -119,6 +125,7 @@ import { Computer } from "./icons/computer.js";
 import { Connect } from "./icons/connect.js";
 import { Copy } from "./icons/copy.js";
 import { CornerDownRight } from "./icons/corner-down-right.js";
+import { Cpu } from "./icons/cpu.js";
 import { Crop } from "./icons/crop.js";
 import { Crown } from "./icons/crown.js";
 import { Cursor } from "./icons/cursor.js";
@@ -157,6 +164,7 @@ import { FileAdd } from "./icons/file-add.js";
 import { FileArchive } from "./icons/file-archive.js";
 import { FileCheck } from "./icons/file-check.js";
 import { FileCode } from "./icons/file-code.js";
+import { FileDiff } from "./icons/file-diff.js";
 import { FileImage } from "./icons/file-image.js";
 import { FileRemove } from "./icons/file-remove.js";
 import { FileSearch } from "./icons/file-search.js";
@@ -167,11 +175,13 @@ import { Film } from "./icons/film.js";
 import { Filter } from "./icons/filter.js";
 import { Fingerprint } from "./icons/fingerprint.js";
 import { Flag } from "./icons/flag.js";
+import { Flask } from "./icons/flask.js";
 import { FlipHorizontal } from "./icons/flip-horizontal.js";
 import { FlipVertical } from "./icons/flip-vertical.js";
 import { Folder } from "./icons/folder.js";
 import { FolderAdd } from "./icons/folder-add.js";
 import { FolderCheck } from "./icons/folder-check.js";
+import { FolderGit } from "./icons/folder-git.js";
 import { FolderLock } from "./icons/folder-lock.js";
 import { FolderOpen } from "./icons/folder-open.js";
 import { FolderRemove } from "./icons/folder-remove.js";
@@ -194,6 +204,8 @@ import { GitFork } from "./icons/git-fork.js";
 import { GitGraph } from "./icons/git-graph.js";
 import { GitMerge } from "./icons/git-merge.js";
 import { GitPullRequest } from "./icons/git-pull-request.js";
+import { GitPullRequestClosed } from "./icons/git-pull-request-closed.js";
+import { GitPullRequestDraft } from "./icons/git-pull-request-draft.js";
 import { Github } from "./icons/github.js";
 import { GithubCopilot } from "./icons/github-copilot.js";
 import { Globe } from "./icons/globe.js";
@@ -211,6 +223,7 @@ import { Grok } from "./icons/grok.js";
 import { Hammer } from "./icons/hammer.js";
 import { Hand } from "./icons/hand.js";
 import { HandWave } from "./icons/hand-wave.js";
+import { HardDrive } from "./icons/hard-drive.js";
 import { Hashtag } from "./icons/hashtag.js";
 import { Heading } from "./icons/heading.js";
 import { Heading1 } from "./icons/heading-1.js";
@@ -232,6 +245,7 @@ import { Import } from "./icons/import.js";
 import { Inbox } from "./icons/inbox.js";
 import { IncomingCall } from "./icons/incoming-call.js";
 import { Indent } from "./icons/indent.js";
+import { InfoCircle } from "./icons/info-circle.js";
 import { InfoSquare } from "./icons/info-square.js";
 import { Instagram } from "./icons/instagram.js";
 import { InstagramColor } from "./icons/instagram-color.js";
@@ -262,11 +276,13 @@ import { Link } from "./icons/link.js";
 import { Linkedin } from "./icons/linkedin.js";
 import { LinkedinColor } from "./icons/linkedin-color.js";
 import { List } from "./icons/list.js";
+import { ListAdd } from "./icons/list-add.js";
 import { ListChecks } from "./icons/list-checks.js";
 import { ListDash } from "./icons/list-dash.js";
 import { ListDown } from "./icons/list-down.js";
 import { ListFilter } from "./icons/list-filter.js";
 import { ListOrdered } from "./icons/list-ordered.js";
+import { ListTree } from "./icons/list-tree.js";
 import { ListUp } from "./icons/list-up.js";
 import { Locate } from "./icons/locate.js";
 import { Lock } from "./icons/lock.js";
@@ -325,6 +341,7 @@ import { Opencode } from "./icons/opencode.js";
 import { Outdent } from "./icons/outdent.js";
 import { OutgoingCall } from "./icons/outgoing-call.js";
 import { Package } from "./icons/package.js";
+import { Paintbrush } from "./icons/paintbrush.js";
 import { Palette } from "./icons/palette.js";
 import { PaperPlane } from "./icons/paper-plane.js";
 import { Paperclip } from "./icons/paperclip.js";
@@ -347,6 +364,8 @@ import { Plane } from "./icons/plane.js";
 import { Play } from "./icons/play.js";
 import { PlayMini } from "./icons/play-mini.js";
 import { Playlist } from "./icons/playlist.js";
+import { Plug } from "./icons/plug.js";
+import { PlugOff } from "./icons/plug-off.js";
 import { Podcast } from "./icons/podcast.js";
 import { Pointer } from "./icons/pointer.js";
 import { Postscript } from "./icons/postscript.js";
@@ -401,6 +420,8 @@ import { Share } from "./icons/share.js";
 import { Shield } from "./icons/shield.js";
 import { ShieldAdd } from "./icons/shield-add.js";
 import { ShieldCheck } from "./icons/shield-check.js";
+import { ShieldOff } from "./icons/shield-off.js";
+import { ShieldQuestion } from "./icons/shield-question.js";
 import { Shopify } from "./icons/shopify.js";
 import { ShopifyColor } from "./icons/shopify-color.js";
 import { ShoppingBag } from "./icons/shopping-bag.js";
@@ -479,6 +500,7 @@ import { TextAlignLeft } from "./icons/text-align-left.js";
 import { TextAlignRight } from "./icons/text-align-right.js";
 import { TextSize } from "./icons/text-size.js";
 import { TextUnderline } from "./icons/text-underline.js";
+import { TextWrap } from "./icons/text-wrap.js";
 import { Threads } from "./icons/threads.js";
 import { ThreeSquares } from "./icons/three-squares.js";
 import { Ticket } from "./icons/ticket.js";
@@ -539,6 +561,7 @@ import { Wifi } from "./icons/wifi.js";
 import { WifiOff } from "./icons/wifi-off.js";
 import { Wind } from "./icons/wind.js";
 import { Windsurf } from "./icons/windsurf.js";
+import { Wrench } from "./icons/wrench.js";
 import { X } from "./icons/x.js";
 import { Xai } from "./icons/xai.js";
 import { Yotpo } from "./icons/yotpo.js";
@@ -596,6 +619,14 @@ export const catalog: CatalogItem[] = [
 		tags: ["album","photos","gallery","images"],
 		variants: ["linear","bold"],
 		component: Album,
+	},
+	{
+		name: "alert-circle",
+		pascalName: "AlertCircle",
+		category: "status",
+		tags: ["alert","warning","error","important","exclamation","circle","notice"],
+		variants: ["linear","bold"],
+		component: AlertCircle,
 	},
 	{
 		name: "alert-triangle",
@@ -765,6 +796,14 @@ export const catalog: CatalogItem[] = [
 		tags: ["arrow","up","direction","navigation","arrow-up-02","hugeicons"],
 		variants: ["linear","bold"],
 		component: ArrowUp,
+	},
+	{
+		name: "arrow-up-circle",
+		pascalName: "ArrowUpCircle",
+		category: "arrows",
+		tags: ["arrow","up","circle","upload","update","upgrade","send"],
+		variants: ["linear","bold"],
+		component: ArrowUpCircle,
 	},
 	{
 		name: "arrow-up-left",
@@ -1071,6 +1110,14 @@ export const catalog: CatalogItem[] = [
 		component: CalendarCheck,
 	},
 	{
+		name: "calendar-clock",
+		pascalName: "CalendarClock",
+		category: "time",
+		tags: ["calendar","clock","schedule","scheduled","time","date","event"],
+		variants: ["linear","bold"],
+		component: CalendarClock,
+	},
+	{
 		name: "calendar-mark",
 		pascalName: "CalendarMark",
 		category: "time",
@@ -1206,6 +1253,30 @@ export const catalog: CatalogItem[] = [
 		tags: ["chat","message","conversation","bubble","comment","chat-01","solar"],
 		variants: ["linear","bold"],
 		component: Chat,
+	},
+	{
+		name: "chat-add",
+		pascalName: "ChatAdd",
+		category: "chat",
+		tags: ["chat","message","comment","bubble","new","add","plus","conversation"],
+		variants: ["linear","bold"],
+		component: ChatAdd,
+	},
+	{
+		name: "chat-question",
+		pascalName: "ChatQuestion",
+		category: "chat",
+		tags: ["chat","message","question","help","ask","support","bubble"],
+		variants: ["linear","bold"],
+		component: ChatQuestion,
+	},
+	{
+		name: "chats",
+		pascalName: "Chats",
+		category: "chat",
+		tags: ["chat","messages","conversation","discussion","bubbles","comments","threads"],
+		variants: ["linear","bold"],
+		component: Chats,
 	},
 	{
 		name: "check",
@@ -1502,6 +1573,14 @@ export const catalog: CatalogItem[] = [
 		tags: ["corner","arrow","nested","indent","reply","sub-item"],
 		variants: ["linear","bold"],
 		component: CornerDownRight,
+	},
+	{
+		name: "cpu",
+		pascalName: "Cpu",
+		category: "devices",
+		tags: ["cpu","chip","processor","hardware","computer","performance"],
+		variants: ["linear","bold"],
+		component: Cpu,
 	},
 	{
 		name: "crop",
@@ -1808,6 +1887,14 @@ export const catalog: CatalogItem[] = [
 		component: FileCode,
 	},
 	{
+		name: "file-diff",
+		pascalName: "FileDiff",
+		category: "files",
+		tags: ["file","diff","changes","compare","plus","minus","patch","document"],
+		variants: ["linear","bold"],
+		component: FileDiff,
+	},
+	{
 		name: "file-image",
 		pascalName: "FileImage",
 		category: "files",
@@ -1888,6 +1975,14 @@ export const catalog: CatalogItem[] = [
 		component: Flag,
 	},
 	{
+		name: "flask",
+		pascalName: "Flask",
+		category: "objects",
+		tags: ["flask","beaker","experiment","lab","beta","test","science"],
+		variants: ["linear","bold"],
+		component: Flask,
+	},
+	{
 		name: "flip-horizontal",
 		pascalName: "FlipHorizontal",
 		category: "editor",
@@ -1926,6 +2021,14 @@ export const catalog: CatalogItem[] = [
 		tags: ["folder","directory","check","approved","done","verified"],
 		variants: ["linear","bold"],
 		component: FolderCheck,
+	},
+	{
+		name: "folder-git",
+		pascalName: "FolderGit",
+		category: "files",
+		tags: ["folder","git","branch","worktree","repository","repo","version-control"],
+		variants: ["linear","bold"],
+		component: FolderGit,
 	},
 	{
 		name: "folder-lock",
@@ -2104,6 +2207,22 @@ export const catalog: CatalogItem[] = [
 		component: GitPullRequest,
 	},
 	{
+		name: "git-pull-request-closed",
+		pascalName: "GitPullRequestClosed",
+		category: "development",
+		tags: ["git","pull-request","pr","closed","rejected","cancelled","version-control"],
+		variants: ["linear","bold"],
+		component: GitPullRequestClosed,
+	},
+	{
+		name: "git-pull-request-draft",
+		pascalName: "GitPullRequestDraft",
+		category: "development",
+		tags: ["git","pull-request","pr","draft","unfinished","review","version-control"],
+		variants: ["linear","bold"],
+		component: GitPullRequestDraft,
+	},
+	{
 		name: "github",
 		pascalName: "Github",
 		category: "brands",
@@ -2238,6 +2357,14 @@ export const catalog: CatalogItem[] = [
 		tags: ["hand-wave","hand","wave","hello","greeting","waving"],
 		variants: ["linear","bold"],
 		component: HandWave,
+	},
+	{
+		name: "hard-drive",
+		pascalName: "HardDrive",
+		category: "devices",
+		tags: ["hard-drive","disk","storage","drive","hardware","computer"],
+		variants: ["linear","bold"],
+		component: HardDrive,
 	},
 	{
 		name: "hashtag",
@@ -2406,6 +2533,14 @@ export const catalog: CatalogItem[] = [
 		tags: ["indent","increase-indent","nest","text","tab"],
 		variants: ["linear","bold"],
 		component: Indent,
+	},
+	{
+		name: "info-circle",
+		pascalName: "InfoCircle",
+		category: "status",
+		tags: ["info","information","about","help","details","circle"],
+		variants: ["linear","bold"],
+		component: InfoCircle,
 	},
 	{
 		name: "info-square",
@@ -2648,6 +2783,14 @@ export const catalog: CatalogItem[] = [
 		component: List,
 	},
 	{
+		name: "list-add",
+		pascalName: "ListAdd",
+		category: "editor",
+		tags: ["list","add","plus","new","queue","append","item"],
+		variants: ["linear","bold"],
+		component: ListAdd,
+	},
+	{
 		name: "list-checks",
 		pascalName: "ListChecks",
 		category: "editor",
@@ -2686,6 +2829,14 @@ export const catalog: CatalogItem[] = [
 		tags: ["list","ordered","numbered","steps","sequence"],
 		variants: ["linear","bold"],
 		component: ListOrdered,
+	},
+	{
+		name: "list-tree",
+		pascalName: "ListTree",
+		category: "editor",
+		tags: ["list","tree","outline","hierarchy","nested","structure"],
+		variants: ["linear","bold"],
+		component: ListTree,
 	},
 	{
 		name: "list-up",
@@ -3152,6 +3303,14 @@ export const catalog: CatalogItem[] = [
 		component: Package,
 	},
 	{
+		name: "paintbrush",
+		pascalName: "Paintbrush",
+		category: "editor",
+		tags: ["paintbrush","brush","paint","art","theme","appearance","design"],
+		variants: ["linear","bold"],
+		component: Paintbrush,
+	},
+	{
 		name: "palette",
 		pascalName: "Palette",
 		category: "editor",
@@ -3326,6 +3485,22 @@ export const catalog: CatalogItem[] = [
 		tags: ["playlist","queue","music","tracks","media"],
 		variants: ["linear","bold"],
 		component: Playlist,
+	},
+	{
+		name: "plug",
+		pascalName: "Plug",
+		category: "devices",
+		tags: ["plug","power","electric","connect","plugin","extension","socket"],
+		variants: ["linear","bold"],
+		component: Plug,
+	},
+	{
+		name: "plug-off",
+		pascalName: "PlugOff",
+		category: "devices",
+		tags: ["plug","off","unplug","unplugged","disconnect","disconnected","power","offline"],
+		variants: ["linear","bold"],
+		component: PlugOff,
 	},
 	{
 		name: "podcast",
@@ -3760,6 +3935,22 @@ export const catalog: CatalogItem[] = [
 		component: ShieldCheck,
 	},
 	{
+		name: "shield-off",
+		pascalName: "ShieldOff",
+		category: "security",
+		tags: ["shield","off","unprotected","insecure","disabled","security"],
+		variants: ["linear","bold"],
+		component: ShieldOff,
+	},
+	{
+		name: "shield-question",
+		pascalName: "ShieldQuestion",
+		category: "security",
+		tags: ["shield","question","unknown","permission","approval","security","help"],
+		variants: ["linear","bold"],
+		component: ShieldQuestion,
+	},
+	{
 		name: "shopify",
 		pascalName: "Shopify",
 		category: "brands",
@@ -4140,7 +4331,7 @@ export const catalog: CatalogItem[] = [
 		name: "status-ready",
 		pascalName: "StatusReady",
 		category: "status",
-		tags: ["status","circle","progress","workflow","ready","dot","active","live","send"],
+		tags: ["status","circle","progress","workflow","ready","dot","active","live","send","circle-dot","issue","open"],
 		variants: ["linear","bold"],
 		component: StatusReady,
 	},
@@ -4383,6 +4574,14 @@ export const catalog: CatalogItem[] = [
 		tags: ["underline","text","format","editor","hugeicons"],
 		variants: ["linear","bold"],
 		component: TextUnderline,
+	},
+	{
+		name: "text-wrap",
+		pascalName: "TextWrap",
+		category: "editor",
+		tags: ["text","wrap","line-wrap","word-wrap","return","editor"],
+		variants: ["linear","bold"],
+		component: TextWrap,
 	},
 	{
 		name: "threads",
@@ -4863,6 +5062,14 @@ export const catalog: CatalogItem[] = [
 		tags: ["ai","code","editor","brand"],
 		variants: ["linear","bold"],
 		component: Windsurf,
+	},
+	{
+		name: "wrench",
+		pascalName: "Wrench",
+		category: "objects",
+		tags: ["wrench","spanner","tool","fix","repair","settings","build"],
+		variants: ["linear","bold"],
+		component: Wrench,
 	},
 	{
 		name: "x",
