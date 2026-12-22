@@ -11,6 +11,17 @@
 	"album": {
 		"tags": ["album", "photos", "gallery", "images"]
 	},
+	"alert-circle": {
+		"tags": [
+			"alert",
+			"warning",
+			"error",
+			"important",
+			"exclamation",
+			"circle",
+			"notice"
+		]
+	},
 	"alert-triangle": {
 		"tags": [
 			"warning",
@@ -164,6 +175,9 @@
 			"arrow-up-02",
 			"hugeicons"
 		]
+	},
+	"arrow-up-circle": {
+		"tags": ["arrow", "up", "circle", "upload", "update", "upgrade", "send"]
 	},
 	"arrow-up-left": {
 		"tags": [
@@ -351,6 +365,17 @@
 	"calendar-check": {
 		"tags": ["calendar", "check", "confirmed", "booked", "done"]
 	},
+	"calendar-clock": {
+		"tags": [
+			"calendar",
+			"clock",
+			"schedule",
+			"scheduled",
+			"time",
+			"date",
+			"event"
+		]
+	},
 	"calendar-mark": {
 		"tags": ["calendar", "date", "event", "mark", "selected", "today", "solar"]
 	},
@@ -443,6 +468,32 @@
 			"comment",
 			"chat-01",
 			"solar"
+		]
+	},
+	"chat-add": {
+		"tags": [
+			"chat",
+			"message",
+			"comment",
+			"bubble",
+			"new",
+			"add",
+			"plus",
+			"conversation"
+		]
+	},
+	"chat-question": {
+		"tags": ["chat", "message", "question", "help", "ask", "support", "bubble"]
+	},
+	"chats": {
+		"tags": [
+			"chat",
+			"messages",
+			"conversation",
+			"discussion",
+			"bubbles",
+			"comments",
+			"threads"
 		]
 	},
 	"check": {
@@ -625,6 +676,9 @@
 	"corner-down-right": {
 		"tags": ["corner", "arrow", "nested", "indent", "reply", "sub-item"]
 	},
+	"cpu": {
+		"tags": ["cpu", "chip", "processor", "hardware", "computer", "performance"]
+	},
 	"crop": {
 		"tags": ["crop", "image", "resize", "trim", "hugeicons"]
 	},
@@ -758,6 +812,18 @@
 	"file-code": {
 		"tags": ["document", "code", "source", "programming", "code-file", "solar"]
 	},
+	"file-diff": {
+		"tags": [
+			"file",
+			"diff",
+			"changes",
+			"compare",
+			"plus",
+			"minus",
+			"patch",
+			"document"
+		]
+	},
 	"file-image": {
 		"tags": ["file", "image", "photo", "picture", "attachment"]
 	},
@@ -795,6 +861,9 @@
 	"flag": {
 		"tags": ["flag", "mark", "report", "milestone", "solar"]
 	},
+	"flask": {
+		"tags": ["flask", "beaker", "experiment", "lab", "beta", "test", "science"]
+	},
 	"flip-horizontal": {
 		"tags": ["flip", "mirror", "horizontal", "reflect", "transform"]
 	},
@@ -809,6 +878,17 @@
 	},
 	"folder-check": {
 		"tags": ["folder", "directory", "check", "approved", "done", "verified"]
+	},
+	"folder-git": {
+		"tags": [
+			"folder",
+			"git",
+			"branch",
+			"worktree",
+			"repository",
+			"repo",
+			"version-control"
+		]
 	},
 	"folder-lock": {
 		"tags": ["folder", "lock", "private", "secure", "protected"]
@@ -891,6 +971,28 @@
 			"solar"
 		]
 	},
+	"git-pull-request-closed": {
+		"tags": [
+			"git",
+			"pull-request",
+			"pr",
+			"closed",
+			"rejected",
+			"cancelled",
+			"version-control"
+		]
+	},
+	"git-pull-request-draft": {
+		"tags": [
+			"git",
+			"pull-request",
+			"pr",
+			"draft",
+			"unfinished",
+			"review",
+			"version-control"
+		]
+	},
 	"github": {
 		"tags": ["git", "code", "repository", "brand"]
 	},
@@ -957,6 +1059,9 @@
 	},
 	"hand-wave": {
 		"tags": ["hand-wave", "hand", "wave", "hello", "greeting", "waving"]
+	},
+	"hard-drive": {
+		"tags": ["hard-drive", "disk", "storage", "drive", "hardware", "computer"]
 	},
 	"hashtag": {
 		"tags": ["hash", "tag", "number", "solar"]
@@ -1053,6 +1158,9 @@
 	},
 	"indent": {
 		"tags": ["indent", "increase-indent", "nest", "text", "tab"]
+	},
+	"info-circle": {
+		"tags": ["info", "information", "about", "help", "details", "circle"]
 	},
 	"info-square": {
 		"tags": ["info", "information", "help", "square", "solar"]
@@ -1181,6 +1289,9 @@
 	"list": {
 		"tags": ["list", "bullets", "items", "editor", "hugeicons"]
 	},
+	"list-add": {
+		"tags": ["list", "add", "plus", "new", "queue", "append", "item"]
+	},
 	"list-checks": {
 		"tags": ["list", "checks", "checklist", "tasks", "todo", "done"]
 	},
@@ -1202,6 +1313,9 @@
 	},
 	"list-ordered": {
 		"tags": ["list", "ordered", "numbered", "steps", "sequence"]
+	},
+	"list-tree": {
+		"tags": ["list", "tree", "outline", "hierarchy", "nested", "structure"]
 	},
 	"list-up": {
 		"tags": [
@@ -1468,6 +1582,17 @@
 	"package": {
 		"tags": ["package", "box", "parcel", "shipping", "delivery", "hugeicons"]
 	},
+	"paintbrush": {
+		"tags": [
+			"paintbrush",
+			"brush",
+			"paint",
+			"art",
+			"theme",
+			"appearance",
+			"design"
+		]
+	},
 	"palette": {
 		"tags": ["palette", "swatches", "color", "design", "solar"]
 	},
@@ -1541,6 +1666,29 @@
 	},
 	"playlist": {
 		"tags": ["playlist", "queue", "music", "tracks", "media"]
+	},
+	"plug": {
+		"tags": [
+			"plug",
+			"power",
+			"electric",
+			"connect",
+			"plugin",
+			"extension",
+			"socket"
+		]
+	},
+	"plug-off": {
+		"tags": [
+			"plug",
+			"off",
+			"unplug",
+			"unplugged",
+			"disconnect",
+			"disconnected",
+			"power",
+			"offline"
+		]
 	},
 	"podcast": {
 		"tags": ["podcast", "audio", "show", "broadcast", "microphone"]
@@ -1747,6 +1895,20 @@
 			"protected",
 			"safe",
 			"solar"
+		]
+	},
+	"shield-off": {
+		"tags": ["shield", "off", "unprotected", "insecure", "disabled", "security"]
+	},
+	"shield-question": {
+		"tags": [
+			"shield",
+			"question",
+			"unknown",
+			"permission",
+			"approval",
+			"security",
+			"help"
 		]
 	},
 	"shopify": {
@@ -2078,7 +2240,10 @@
 			"dot",
 			"active",
 			"live",
-			"send"
+			"send",
+			"circle-dot",
+			"issue",
+			"open"
 		]
 	},
 	"status-snoozed": {
@@ -2223,6 +2388,9 @@
 	},
 	"text-underline": {
 		"tags": ["underline", "text", "format", "editor", "hugeicons"]
+	},
+	"text-wrap": {
+		"tags": ["text", "wrap", "line-wrap", "word-wrap", "return", "editor"]
 	},
 	"threads": {
 		"tags": ["brand", "threads"]
@@ -2443,6 +2611,9 @@
 	},
 	"windsurf": {
 		"tags": ["ai", "code", "editor", "brand"]
+	},
+	"wrench": {
+		"tags": ["wrench", "spanner", "tool", "fix", "repair", "settings", "build"]
 	},
 	"x": {
 		"tags": ["brand", "social", "twitter"]
