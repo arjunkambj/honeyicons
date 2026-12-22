@@ -1,4 +1,27 @@
 import {
+	AlertCircle,
+	InfoCircle,
+	ArrowUpCircle,
+	ChatAdd,
+	Chats,
+	ChatQuestion,
+	FolderGit,
+	FileDiff,
+	GitPullRequestDraft,
+	GitPullRequestClosed,
+	ShieldOff,
+	ShieldQuestion,
+	Plug,
+	PlugOff,
+	Cpu,
+	HardDrive,
+	Wrench,
+	Flask,
+	TextWrap,
+	ListTree,
+	ListAdd,
+	Paintbrush,
+	CalendarClock,
 	Alia,
 	AliaColor,
 	Applovin,
@@ -106,6 +129,10 @@ import { DocsShell } from "@/components/docs/docs-shell";
 import { PageActions } from "@/components/page-header";
 
 const sections = [
+	{
+		id: "version-0029",
+		label: "0.0.29 · 23 icons for alerts, chat, git, files, and devices",
+	},
 	{ id: "version-0028", label: "0.0.28 · Six new icons and matching frames" },
 	{
 		id: "version-0027",
@@ -160,6 +187,32 @@ const addedIcons = [
 		description: "Invite someone or create an account.",
 	},
 	{ name: "Card", Icon: Card, description: "Cards, billing, and payments." },
+] as const;
+
+const version0029Highlights = [
+	{ name: "AlertCircle", Icon: AlertCircle },
+	{ name: "InfoCircle", Icon: InfoCircle },
+	{ name: "ArrowUpCircle", Icon: ArrowUpCircle },
+	{ name: "ChatAdd", Icon: ChatAdd },
+	{ name: "Chats", Icon: Chats },
+	{ name: "ChatQuestion", Icon: ChatQuestion },
+	{ name: "FolderGit", Icon: FolderGit },
+	{ name: "FileDiff", Icon: FileDiff },
+	{ name: "GitPullRequestDraft", Icon: GitPullRequestDraft },
+	{ name: "GitPullRequestClosed", Icon: GitPullRequestClosed },
+	{ name: "ShieldOff", Icon: ShieldOff },
+	{ name: "ShieldQuestion", Icon: ShieldQuestion },
+	{ name: "Plug", Icon: Plug },
+	{ name: "PlugOff", Icon: PlugOff },
+	{ name: "Cpu", Icon: Cpu },
+	{ name: "HardDrive", Icon: HardDrive },
+	{ name: "Wrench", Icon: Wrench },
+	{ name: "Flask", Icon: Flask },
+	{ name: "TextWrap", Icon: TextWrap },
+	{ name: "ListTree", Icon: ListTree },
+	{ name: "ListAdd", Icon: ListAdd },
+	{ name: "Paintbrush", Icon: Paintbrush },
+	{ name: "CalendarClock", Icon: CalendarClock },
 ] as const;
 
 const version0028Highlights = [
@@ -323,6 +376,55 @@ function ChangelogPage() {
 				description="New icons and fixes in each release of @honeyicons/react, newest first."
 				toc={sections}
 			>
+				<section
+					aria-labelledby="version-0029"
+					className="border-t border-border pt-8"
+				>
+					<time
+						dateTime="2026-12-23"
+						className="text-label text-muted-foreground"
+					>
+						December 23, 2026
+					</time>
+					<h2
+						id="version-0029"
+						className="mt-2 scroll-mt-32 font-semibold text-heading lg:scroll-mt-24"
+					>
+						0.0.29 · 23 icons for alerts, chat, git, files, and devices
+					</h2>
+					<ul className="mt-6 flex flex-wrap gap-2">
+						{version0029Highlights.map(({ name, Icon }) => (
+							<li
+								key={name}
+								title={name}
+								className="flex size-12 items-center justify-center surface rounded-xl"
+							>
+								<Icon size={24} aria-label={name} />
+							</li>
+						))}
+					</ul>
+					<ul className="mt-6 flex list-disc flex-col gap-2 pl-6 text-body text-muted-foreground">
+						<li>
+							AlertCircle and InfoCircle join the status icons, and
+							ArrowUpCircle joins the arrows.
+						</li>
+						<li>
+							ChatAdd, ChatQuestion, and Chats use the same bubble as Chat.
+						</li>
+						<li>
+							FolderGit and FileDiff join the files. GitPullRequestDraft and
+							GitPullRequestClosed pair with GitPullRequest.
+						</li>
+						<li>
+							ShieldOff, ShieldQuestion, Plug, PlugOff, Cpu, HardDrive, Wrench,
+							and Flask cover security, devices, and tools.
+						</li>
+						<li>
+							TextWrap, ListTree, ListAdd, and Paintbrush join the editor icons,
+							and CalendarClock joins the calendars.
+						</li>
+					</ul>
+				</section>
 				<section
 					aria-labelledby="version-0028"
 					className="border-t border-border pt-8"
