@@ -4,6 +4,7 @@ import { Activity } from "./icons/activity.js";
 import { Add } from "./icons/add.js";
 import { Alarm } from "./icons/alarm.js";
 import { Album } from "./icons/album.js";
+import { AlertCircle } from "./icons/alert-circle.js";
 import { AlertTriangle } from "./icons/alert-triangle.js";
 import { Alia } from "./icons/alia.js";
 import { AliaColor } from "./icons/alia-color.js";
@@ -25,6 +26,7 @@ import { ArrowDownRight } from "./icons/arrow-down-right.js";
 import { ArrowLeft } from "./icons/arrow-left.js";
 import { ArrowRight } from "./icons/arrow-right.js";
 import { ArrowUp } from "./icons/arrow-up.js";
+import { ArrowUpCircle } from "./icons/arrow-up-circle.js";
 import { ArrowUpLeft } from "./icons/arrow-up-left.js";
 import { ArrowUpRight } from "./icons/arrow-up-right.js";
 import { AtSign } from "./icons/at-sign.js";
@@ -63,6 +65,7 @@ import { Calculator } from "./icons/calculator.js";
 import { Calendar } from "./icons/calendar.js";
 import { CalendarAdd } from "./icons/calendar-add.js";
 import { CalendarCheck } from "./icons/calendar-check.js";
+import { CalendarClock } from "./icons/calendar-clock.js";
 import { CalendarMark } from "./icons/calendar-mark.js";
 import { CalendarRange } from "./icons/calendar-range.js";
 import { CalendarRemove } from "./icons/calendar-remove.js";
@@ -80,6 +83,9 @@ import { ChartCandlestick } from "./icons/chart-candlestick.js";
 import { ChartLine } from "./icons/chart-line.js";
 import { ChartPie } from "./icons/chart-pie.js";
 import { Chat } from "./icons/chat.js";
+import { ChatAdd } from "./icons/chat-add.js";
+import { ChatQuestion } from "./icons/chat-question.js";
+import { Chats } from "./icons/chats.js";
 import { Check } from "./icons/check.js";
 import { CheckDouble } from "./icons/check-double.js";
 import { ChevronDown } from "./icons/chevron-down.js";
@@ -117,6 +123,7 @@ import { Computer } from "./icons/computer.js";
 import { Connect } from "./icons/connect.js";
 import { Copy } from "./icons/copy.js";
 import { CornerDownRight } from "./icons/corner-down-right.js";
+import { Cpu } from "./icons/cpu.js";
 import { Crop } from "./icons/crop.js";
 import { Crown } from "./icons/crown.js";
 import { Cursor } from "./icons/cursor.js";
@@ -155,6 +162,7 @@ import { FileAdd } from "./icons/file-add.js";
 import { FileArchive } from "./icons/file-archive.js";
 import { FileCheck } from "./icons/file-check.js";
 import { FileCode } from "./icons/file-code.js";
+import { FileDiff } from "./icons/file-diff.js";
 import { FileImage } from "./icons/file-image.js";
 import { FileRemove } from "./icons/file-remove.js";
 import { FileSearch } from "./icons/file-search.js";
@@ -165,11 +173,13 @@ import { Film } from "./icons/film.js";
 import { Filter } from "./icons/filter.js";
 import { Fingerprint } from "./icons/fingerprint.js";
 import { Flag } from "./icons/flag.js";
+import { Flask } from "./icons/flask.js";
 import { FlipHorizontal } from "./icons/flip-horizontal.js";
 import { FlipVertical } from "./icons/flip-vertical.js";
 import { Folder } from "./icons/folder.js";
 import { FolderAdd } from "./icons/folder-add.js";
 import { FolderCheck } from "./icons/folder-check.js";
+import { FolderGit } from "./icons/folder-git.js";
 import { FolderLock } from "./icons/folder-lock.js";
 import { FolderOpen } from "./icons/folder-open.js";
 import { FolderRemove } from "./icons/folder-remove.js";
@@ -192,6 +202,8 @@ import { GitFork } from "./icons/git-fork.js";
 import { GitGraph } from "./icons/git-graph.js";
 import { GitMerge } from "./icons/git-merge.js";
 import { GitPullRequest } from "./icons/git-pull-request.js";
+import { GitPullRequestClosed } from "./icons/git-pull-request-closed.js";
+import { GitPullRequestDraft } from "./icons/git-pull-request-draft.js";
 import { Github } from "./icons/github.js";
 import { GithubCopilot } from "./icons/github-copilot.js";
 import { Globe } from "./icons/globe.js";
@@ -209,6 +221,7 @@ import { Grok } from "./icons/grok.js";
 import { Hammer } from "./icons/hammer.js";
 import { Hand } from "./icons/hand.js";
 import { HandWave } from "./icons/hand-wave.js";
+import { HardDrive } from "./icons/hard-drive.js";
 import { Hashtag } from "./icons/hashtag.js";
 import { Heading } from "./icons/heading.js";
 import { Heading1 } from "./icons/heading-1.js";
@@ -230,6 +243,7 @@ import { Import } from "./icons/import.js";
 import { Inbox } from "./icons/inbox.js";
 import { IncomingCall } from "./icons/incoming-call.js";
 import { Indent } from "./icons/indent.js";
+import { InfoCircle } from "./icons/info-circle.js";
 import { InfoSquare } from "./icons/info-square.js";
 import { Instagram } from "./icons/instagram.js";
 import { InstagramColor } from "./icons/instagram-color.js";
@@ -260,11 +274,13 @@ import { Link } from "./icons/link.js";
 import { Linkedin } from "./icons/linkedin.js";
 import { LinkedinColor } from "./icons/linkedin-color.js";
 import { List } from "./icons/list.js";
+import { ListAdd } from "./icons/list-add.js";
 import { ListChecks } from "./icons/list-checks.js";
 import { ListDash } from "./icons/list-dash.js";
 import { ListDown } from "./icons/list-down.js";
 import { ListFilter } from "./icons/list-filter.js";
 import { ListOrdered } from "./icons/list-ordered.js";
+import { ListTree } from "./icons/list-tree.js";
 import { ListUp } from "./icons/list-up.js";
 import { Locate } from "./icons/locate.js";
 import { Lock } from "./icons/lock.js";
@@ -323,6 +339,7 @@ import { Opencode } from "./icons/opencode.js";
 import { Outdent } from "./icons/outdent.js";
 import { OutgoingCall } from "./icons/outgoing-call.js";
 import { Package } from "./icons/package.js";
+import { Paintbrush } from "./icons/paintbrush.js";
 import { Palette } from "./icons/palette.js";
 import { PaperPlane } from "./icons/paper-plane.js";
 import { Paperclip } from "./icons/paperclip.js";
@@ -345,6 +362,8 @@ import { Plane } from "./icons/plane.js";
 import { Play } from "./icons/play.js";
 import { PlayMini } from "./icons/play-mini.js";
 import { Playlist } from "./icons/playlist.js";
+import { Plug } from "./icons/plug.js";
+import { PlugOff } from "./icons/plug-off.js";
 import { Podcast } from "./icons/podcast.js";
 import { Pointer } from "./icons/pointer.js";
 import { Postscript } from "./icons/postscript.js";
@@ -399,6 +418,8 @@ import { Share } from "./icons/share.js";
 import { Shield } from "./icons/shield.js";
 import { ShieldAdd } from "./icons/shield-add.js";
 import { ShieldCheck } from "./icons/shield-check.js";
+import { ShieldOff } from "./icons/shield-off.js";
+import { ShieldQuestion } from "./icons/shield-question.js";
 import { Shopify } from "./icons/shopify.js";
 import { ShopifyColor } from "./icons/shopify-color.js";
 import { ShoppingBag } from "./icons/shopping-bag.js";
@@ -477,6 +498,7 @@ import { TextAlignLeft } from "./icons/text-align-left.js";
 import { TextAlignRight } from "./icons/text-align-right.js";
 import { TextSize } from "./icons/text-size.js";
 import { TextUnderline } from "./icons/text-underline.js";
+import { TextWrap } from "./icons/text-wrap.js";
 import { Threads } from "./icons/threads.js";
 import { ThreeSquares } from "./icons/three-squares.js";
 import { Ticket } from "./icons/ticket.js";
@@ -537,6 +559,7 @@ import { Wifi } from "./icons/wifi.js";
 import { WifiOff } from "./icons/wifi-off.js";
 import { Wind } from "./icons/wind.js";
 import { Windsurf } from "./icons/windsurf.js";
+import { Wrench } from "./icons/wrench.js";
 import { X } from "./icons/x.js";
 import { Xai } from "./icons/xai.js";
 import { Yotpo } from "./icons/yotpo.js";
@@ -554,6 +577,7 @@ export const icons = {
 	"add": Add,
 	"alarm": Alarm,
 	"album": Album,
+	"alert-circle": AlertCircle,
 	"alert-triangle": AlertTriangle,
 	"alia": Alia,
 	"alia-color": AliaColor,
@@ -576,6 +600,7 @@ export const icons = {
 	"arrow-left": ArrowLeft,
 	"arrow-right": ArrowRight,
 	"arrow-up": ArrowUp,
+	"arrow-up-circle": ArrowUpCircle,
 	"arrow-up-left": ArrowUpLeft,
 	"arrow-up-right": ArrowUpRight,
 	"at-sign": AtSign,
@@ -614,6 +639,7 @@ export const icons = {
 	"calendar": Calendar,
 	"calendar-add": CalendarAdd,
 	"calendar-check": CalendarCheck,
+	"calendar-clock": CalendarClock,
 	"calendar-mark": CalendarMark,
 	"calendar-range": CalendarRange,
 	"calendar-remove": CalendarRemove,
@@ -632,6 +658,9 @@ export const icons = {
 	"chart-line": ChartLine,
 	"chart-pie": ChartPie,
 	"chat": Chat,
+	"chat-add": ChatAdd,
+	"chat-question": ChatQuestion,
+	"chats": Chats,
 	"check": Check,
 	"check-double": CheckDouble,
 	"chevron-down": ChevronDown,
@@ -669,6 +698,7 @@ export const icons = {
 	"connect": Connect,
 	"copy": Copy,
 	"corner-down-right": CornerDownRight,
+	"cpu": Cpu,
 	"crop": Crop,
 	"crown": Crown,
 	"cursor": Cursor,
@@ -707,6 +737,7 @@ export const icons = {
 	"file-archive": FileArchive,
 	"file-check": FileCheck,
 	"file-code": FileCode,
+	"file-diff": FileDiff,
 	"file-image": FileImage,
 	"file-remove": FileRemove,
 	"file-search": FileSearch,
@@ -717,11 +748,13 @@ export const icons = {
 	"filter": Filter,
 	"fingerprint": Fingerprint,
 	"flag": Flag,
+	"flask": Flask,
 	"flip-horizontal": FlipHorizontal,
 	"flip-vertical": FlipVertical,
 	"folder": Folder,
 	"folder-add": FolderAdd,
 	"folder-check": FolderCheck,
+	"folder-git": FolderGit,
 	"folder-lock": FolderLock,
 	"folder-open": FolderOpen,
 	"folder-remove": FolderRemove,
@@ -744,6 +777,8 @@ export const icons = {
 	"git-graph": GitGraph,
 	"git-merge": GitMerge,
 	"git-pull-request": GitPullRequest,
+	"git-pull-request-closed": GitPullRequestClosed,
+	"git-pull-request-draft": GitPullRequestDraft,
 	"github": Github,
 	"github-copilot": GithubCopilot,
 	"globe": Globe,
@@ -761,6 +796,7 @@ export const icons = {
 	"hammer": Hammer,
 	"hand": Hand,
 	"hand-wave": HandWave,
+	"hard-drive": HardDrive,
 	"hashtag": Hashtag,
 	"heading": Heading,
 	"heading-1": Heading1,
@@ -782,6 +818,7 @@ export const icons = {
 	"inbox": Inbox,
 	"incoming-call": IncomingCall,
 	"indent": Indent,
+	"info-circle": InfoCircle,
 	"info-square": InfoSquare,
 	"instagram": Instagram,
 	"instagram-color": InstagramColor,
@@ -812,11 +849,13 @@ export const icons = {
 	"linkedin": Linkedin,
 	"linkedin-color": LinkedinColor,
 	"list": List,
+	"list-add": ListAdd,
 	"list-checks": ListChecks,
 	"list-dash": ListDash,
 	"list-down": ListDown,
 	"list-filter": ListFilter,
 	"list-ordered": ListOrdered,
+	"list-tree": ListTree,
 	"list-up": ListUp,
 	"locate": Locate,
 	"lock": Lock,
@@ -875,6 +914,7 @@ export const icons = {
 	"outdent": Outdent,
 	"outgoing-call": OutgoingCall,
 	"package": Package,
+	"paintbrush": Paintbrush,
 	"palette": Palette,
 	"paper-plane": PaperPlane,
 	"paperclip": Paperclip,
@@ -897,6 +937,8 @@ export const icons = {
 	"play": Play,
 	"play-mini": PlayMini,
 	"playlist": Playlist,
+	"plug": Plug,
+	"plug-off": PlugOff,
 	"podcast": Podcast,
 	"pointer": Pointer,
 	"postscript": Postscript,
@@ -951,6 +993,8 @@ export const icons = {
 	"shield": Shield,
 	"shield-add": ShieldAdd,
 	"shield-check": ShieldCheck,
+	"shield-off": ShieldOff,
+	"shield-question": ShieldQuestion,
 	"shopify": Shopify,
 	"shopify-color": ShopifyColor,
 	"shopping-bag": ShoppingBag,
@@ -1030,6 +1074,7 @@ export const icons = {
 	"text-align-right": TextAlignRight,
 	"text-size": TextSize,
 	"text-underline": TextUnderline,
+	"text-wrap": TextWrap,
 	"threads": Threads,
 	"three-squares": ThreeSquares,
 	"ticket": Ticket,
@@ -1090,6 +1135,7 @@ export const icons = {
 	"wifi-off": WifiOff,
 	"wind": Wind,
 	"windsurf": Windsurf,
+	"wrench": Wrench,
 	"x": X,
 	"xai": Xai,
 	"yotpo": Yotpo,
@@ -1110,6 +1156,7 @@ export type IconVariantMap = {
 	"add": "linear" | "bold";
 	"alarm": "linear" | "bold";
 	"album": "linear" | "bold";
+	"alert-circle": "linear" | "bold";
 	"alert-triangle": "linear" | "bold";
 	"alia": "linear" | "bold";
 	"alia-color": "linear" | "bold";
@@ -1132,6 +1179,7 @@ export type IconVariantMap = {
 	"arrow-left": "linear" | "bold";
 	"arrow-right": "linear" | "bold";
 	"arrow-up": "linear" | "bold";
+	"arrow-up-circle": "linear" | "bold";
 	"arrow-up-left": "linear" | "bold";
 	"arrow-up-right": "linear" | "bold";
 	"at-sign": "linear" | "bold";
@@ -1170,6 +1218,7 @@ export type IconVariantMap = {
 	"calendar": "linear" | "bold";
 	"calendar-add": "linear" | "bold";
 	"calendar-check": "linear" | "bold";
+	"calendar-clock": "linear" | "bold";
 	"calendar-mark": "linear" | "bold";
 	"calendar-range": "linear" | "bold";
 	"calendar-remove": "linear" | "bold";
@@ -1188,6 +1237,9 @@ export type IconVariantMap = {
 	"chart-line": "linear" | "bold";
 	"chart-pie": "linear" | "bold";
 	"chat": "linear" | "bold";
+	"chat-add": "linear" | "bold";
+	"chat-question": "linear" | "bold";
+	"chats": "linear" | "bold";
 	"check": "linear" | "bold";
 	"check-double": "linear" | "bold";
 	"chevron-down": "linear" | "bold";
@@ -1225,6 +1277,7 @@ export type IconVariantMap = {
 	"connect": "linear" | "bold";
 	"copy": "linear" | "bold";
 	"corner-down-right": "linear" | "bold";
+	"cpu": "linear" | "bold";
 	"crop": "linear" | "bold";
 	"crown": "linear" | "bold";
 	"cursor": "linear" | "bold";
@@ -1263,6 +1316,7 @@ export type IconVariantMap = {
 	"file-archive": "linear" | "bold";
 	"file-check": "linear" | "bold";
 	"file-code": "linear" | "bold";
+	"file-diff": "linear" | "bold";
 	"file-image": "linear" | "bold";
 	"file-remove": "linear" | "bold";
 	"file-search": "linear" | "bold";
@@ -1273,11 +1327,13 @@ export type IconVariantMap = {
 	"filter": "linear" | "bold";
 	"fingerprint": "linear" | "bold";
 	"flag": "linear" | "bold";
+	"flask": "linear" | "bold";
 	"flip-horizontal": "linear" | "bold";
 	"flip-vertical": "linear" | "bold";
 	"folder": "linear" | "bold";
 	"folder-add": "linear" | "bold";
 	"folder-check": "linear" | "bold";
+	"folder-git": "linear" | "bold";
 	"folder-lock": "linear" | "bold";
 	"folder-open": "linear" | "bold";
 	"folder-remove": "linear" | "bold";
@@ -1300,6 +1356,8 @@ export type IconVariantMap = {
 	"git-graph": "linear" | "bold";
 	"git-merge": "linear" | "bold";
 	"git-pull-request": "linear" | "bold";
+	"git-pull-request-closed": "linear" | "bold";
+	"git-pull-request-draft": "linear" | "bold";
 	"github": "linear" | "bold";
 	"github-copilot": "linear" | "bold";
 	"globe": "linear" | "bold";
@@ -1317,6 +1375,7 @@ export type IconVariantMap = {
 	"hammer": "linear" | "bold";
 	"hand": "linear" | "bold";
 	"hand-wave": "linear" | "bold";
+	"hard-drive": "linear" | "bold";
 	"hashtag": "linear" | "bold";
 	"heading": "linear" | "bold";
 	"heading-1": "linear" | "bold";
@@ -1338,6 +1397,7 @@ export type IconVariantMap = {
 	"inbox": "linear" | "bold";
 	"incoming-call": "linear" | "bold";
 	"indent": "linear" | "bold";
+	"info-circle": "linear" | "bold";
 	"info-square": "linear" | "bold";
 	"instagram": "linear" | "bold";
 	"instagram-color": "linear" | "bold";
@@ -1368,11 +1428,13 @@ export type IconVariantMap = {
 	"linkedin": "linear" | "bold";
 	"linkedin-color": "linear" | "bold";
 	"list": "linear" | "bold";
+	"list-add": "linear" | "bold";
 	"list-checks": "linear" | "bold";
 	"list-dash": "linear" | "bold";
 	"list-down": "linear" | "bold";
 	"list-filter": "linear" | "bold";
 	"list-ordered": "linear" | "bold";
+	"list-tree": "linear" | "bold";
 	"list-up": "linear" | "bold";
 	"locate": "linear" | "bold";
 	"lock": "linear" | "bold";
@@ -1431,6 +1493,7 @@ export type IconVariantMap = {
 	"outdent": "linear" | "bold";
 	"outgoing-call": "linear" | "bold";
 	"package": "linear" | "bold";
+	"paintbrush": "linear" | "bold";
 	"palette": "linear" | "bold";
 	"paper-plane": "linear" | "bold";
 	"paperclip": "linear" | "bold";
@@ -1453,6 +1516,8 @@ export type IconVariantMap = {
 	"play": "linear" | "bold";
 	"play-mini": "linear" | "bold";
 	"playlist": "linear" | "bold";
+	"plug": "linear" | "bold";
+	"plug-off": "linear" | "bold";
 	"podcast": "linear" | "bold";
 	"pointer": "linear" | "bold";
 	"postscript": "linear" | "bold";
@@ -1507,6 +1572,8 @@ export type IconVariantMap = {
 	"shield": "linear" | "bold";
 	"shield-add": "linear" | "bold";
 	"shield-check": "linear" | "bold";
+	"shield-off": "linear" | "bold";
+	"shield-question": "linear" | "bold";
 	"shopify": "linear" | "bold";
 	"shopify-color": "linear" | "bold";
 	"shopping-bag": "linear" | "bold";
@@ -1586,6 +1653,7 @@ export type IconVariantMap = {
 	"text-align-right": "linear" | "bold";
 	"text-size": "linear" | "bold";
 	"text-underline": "linear" | "bold";
+	"text-wrap": "linear" | "bold";
 	"threads": "linear" | "bold";
 	"three-squares": "linear" | "bold";
 	"ticket": "linear" | "bold";
@@ -1646,6 +1714,7 @@ export type IconVariantMap = {
 	"wifi-off": "linear" | "bold";
 	"wind": "linear" | "bold";
 	"windsurf": "linear" | "bold";
+	"wrench": "linear" | "bold";
 	"x": "linear" | "bold";
 	"xai": "linear" | "bold";
 	"yotpo": "linear" | "bold";
